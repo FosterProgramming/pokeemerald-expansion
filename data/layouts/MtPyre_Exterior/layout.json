@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_MT_PYRE_EXTERIOR",
-  "name": "MtPyre_Exterior_Layout",
+  "name": "MtPyre_Exterior",
   "primary_tileset": "gTileset_General",
   "secondary_tileset": "gTileset_Facility",
   "width": 38,

@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_DESERT_UNDERPASS",
-  "name": "DesertUnderpass_Layout",
+  "name": "DesertUnderpass",
   "primary_tileset": "gTileset_General",
   "secondary_tileset": "gTileset_Cave",
   "width": 139,

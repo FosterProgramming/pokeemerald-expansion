@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_SLATEPORT_CITY_STERNS_SHIPYARD_2F",
-  "name": "SlateportCity_SternsShipyard_2F_Layout",
+  "name": "SlateportCity_SternsShipyard_2F",
   "primary_tileset": "gTileset_General",
   "secondary_tileset": "gTileset_Facility",
   "width": 17,

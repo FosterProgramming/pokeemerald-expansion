@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_LITTLEROOT_TOWN",
-  "name": "LittlerootTown_Layout",
+  "name": "LittlerootTown",
   "primary_tileset": "gTileset_General",
   "secondary_tileset": "gTileset_Petalburg",
   "width": 20,

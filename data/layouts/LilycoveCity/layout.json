@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_LILYCOVE_CITY",
-  "name": "LilycoveCity_Layout",
+  "name": "LilycoveCity",
   "primary_tileset": "gTileset_General",
   "secondary_tileset": "gTileset_Lilycove",
   "width": 80,

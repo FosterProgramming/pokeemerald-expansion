@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_ROUTE104_MR_BRINEYS_HOUSE",
-  "name": "Route104_MrBrineysHouse_Layout",
+  "name": "Route104_MrBrineysHouse",
   "primary_tileset": "gTileset_Building",
   "secondary_tileset": "gTileset_GenericBuilding",
   "width": 12,

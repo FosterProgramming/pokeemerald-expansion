@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_RUSTBORO_CITY_FLAT2_3F",
-  "name": "RustboroCity_Flat2_3F_Layout",
+  "name": "RustboroCity_Flat2_3F",
   "primary_tileset": "gTileset_Building",
   "secondary_tileset": "gTileset_GenericBuilding",
   "width": 14,

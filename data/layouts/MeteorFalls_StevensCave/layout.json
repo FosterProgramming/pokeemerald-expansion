@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_METEOR_FALLS_STEVENS_CAVE",
-  "name": "MeteorFalls_StevensCave_Layout",
+  "name": "MeteorFalls_StevensCave",
   "primary_tileset": "gTileset_General",
   "secondary_tileset": "gTileset_MeteorFalls",
   "width": 30,

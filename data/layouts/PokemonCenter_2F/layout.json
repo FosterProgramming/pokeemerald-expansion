@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_POKEMON_CENTER_2F",
-  "name": "PokemonCenter_2F_Layout",
+  "name": "PokemonCenter_2F",
   "primary_tileset": "gTileset_Building",
   "secondary_tileset": "gTileset_PokemonCenter",
   "width": 14,

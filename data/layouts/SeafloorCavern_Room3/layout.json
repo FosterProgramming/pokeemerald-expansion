@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_SEAFLOOR_CAVERN_ROOM3",
-  "name": "SeafloorCavern_Room3_Layout",
+  "name": "SeafloorCavern_Room3",
   "primary_tileset": "gTileset_General",
   "secondary_tileset": "gTileset_Cave",
   "width": 16,

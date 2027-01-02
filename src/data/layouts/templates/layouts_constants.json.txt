@@ -1,0 +1,10 @@
+#ifndef GUARD_CONSTANTS_LAYOUTS_H
+#define GUARD_CONSTANTS_LAYOUTS_H
+{{ doNotModifyHeader }}
+{% set iterator = 1 %}
+## for layout in layouts
+#define {{ layout.id }} {{ iterator }}
+{% set iterator = iterator + 1 %}
+## endfor
+
+#endif // GUARD_CONSTANTS_LAYOUTS_H

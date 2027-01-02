@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_MARINE_CAVE_ENTRANCE",
-  "name": "MarineCave_Entrance_Layout",
+  "name": "MarineCave_Entrance",
   "primary_tileset": "gTileset_General",
   "secondary_tileset": "gTileset_Cave",
   "width": 20,

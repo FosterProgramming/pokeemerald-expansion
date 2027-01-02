@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_NAVEL_ROCK_FORK",
-  "name": "NavelRock_Fork_Layout",
+  "name": "NavelRock_Fork",
   "primary_tileset": "gTileset_General",
   "secondary_tileset": "gTileset_NavelRock",
   "width": 27,

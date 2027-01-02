@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_LILYCOVE_CITY_POKEMON_TRAINER_FAN_CLUB",
-  "name": "LilycoveCity_PokemonTrainerFanClub_Layout",
+  "name": "LilycoveCity_PokemonTrainerFanClub",
   "primary_tileset": "gTileset_Building",
   "secondary_tileset": "gTileset_GenericBuilding",
   "width": 12,

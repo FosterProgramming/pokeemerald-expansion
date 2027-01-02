@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_LAVARIDGE_TOWN_HERB_SHOP",
-  "name": "LavaridgeTown_HerbShop_Layout",
+  "name": "LavaridgeTown_HerbShop",
   "primary_tileset": "gTileset_Building",
   "secondary_tileset": "gTileset_Shop",
   "width": 11,

@@ -1,0 +1,13 @@
+{{ doNotModifyHeader }}
+#include "global.h"
+
+## for layout in layouts
+extern const struct MapLayout {{ layout.name }}_Layout;
+## endfor
+
+const struct MapLayout *const gMapLayouts[] =
+{
+## for layout in layouts
+    &{{ layout.name }}_Layout,
+## endfor
+};

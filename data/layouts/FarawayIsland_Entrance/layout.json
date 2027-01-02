@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_FARAWAY_ISLAND_ENTRANCE",
-  "name": "FarawayIsland_Entrance_Layout",
+  "name": "FarawayIsland_Entrance",
   "primary_tileset": "gTileset_General",
   "secondary_tileset": "gTileset_Rustboro",
   "width": 34,

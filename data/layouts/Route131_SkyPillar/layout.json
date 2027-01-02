@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_ROUTE131_SKY_PILLAR",
-  "name": "Route131_SkyPillar_Layout",
+  "name": "Route131_SkyPillar",
   "primary_tileset": "gTileset_General",
   "secondary_tileset": "gTileset_Pacifidlog",
   "width": 60,

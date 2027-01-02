@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_ROUTE114_LANETTES_HOUSE",
-  "name": "Route114_LanettesHouse_Layout",
+  "name": "Route114_LanettesHouse",
   "primary_tileset": "gTileset_Building",
   "secondary_tileset": "gTileset_Lab",
   "width": 11,

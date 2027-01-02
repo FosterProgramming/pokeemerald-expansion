@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_SOUTHERN_ISLAND_INTERIOR",
-  "name": "SouthernIsland_Interior_Layout",
+  "name": "SouthernIsland_Interior",
   "primary_tileset": "gTileset_General",
   "secondary_tileset": "gTileset_Rustboro",
   "width": 27,

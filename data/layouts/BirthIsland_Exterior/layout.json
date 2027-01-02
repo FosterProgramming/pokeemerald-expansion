@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_BIRTH_ISLAND_EXTERIOR",
-  "name": "BirthIsland_Exterior_Layout",
+  "name": "BirthIsland_Exterior",
   "primary_tileset": "gTileset_General",
   "secondary_tileset": "gTileset_Dewford",
   "width": 30,

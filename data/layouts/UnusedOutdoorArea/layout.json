@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_UNUSED_OUTDOOR_AREA",
-  "name": "UnusedOutdoorArea_Layout",
+  "name": "UnusedOutdoorArea",
   "primary_tileset": "gTileset_General",
   "secondary_tileset": "0",
   "width": 58,

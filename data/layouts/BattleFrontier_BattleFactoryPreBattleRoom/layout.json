@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_BATTLE_FRONTIER_BATTLE_FACTORY_PRE_BATTLE_ROOM",
-  "name": "BattleFrontier_BattleFactoryPreBattleRoom_Layout",
+  "name": "BattleFrontier_BattleFactoryPreBattleRoom",
   "primary_tileset": "gTileset_Building",
   "secondary_tileset": "gTileset_BattleFactory",
   "width": 17,

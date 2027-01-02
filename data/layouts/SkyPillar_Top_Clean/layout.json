@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_SKY_PILLAR_TOP_CLEAN",
-  "name": "SkyPillar_Top_Clean_Layout",
+  "name": "SkyPillar_Top_Clean",
   "primary_tileset": "gTileset_General",
   "secondary_tileset": "gTileset_Pacifidlog",
   "width": 27,

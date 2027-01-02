@@ -1,443 +1,1768 @@
-[
-  "data/layouts/PetalburgCity",
-  "data/layouts/SlateportCity",
-  "data/layouts/MauvilleCity",
-  "data/layouts/RustboroCity",
-  "data/layouts/FortreeCity",
-  "data/layouts/LilycoveCity",
-  "data/layouts/MossdeepCity",
-  "data/layouts/SootopolisCity",
-  "data/layouts/EverGrandeCity",
-  "data/layouts/LittlerootTown",
-  "data/layouts/OldaleTown",
-  "data/layouts/DewfordTown",
-  "data/layouts/LavaridgeTown",
-  "data/layouts/FallarborTown",
-  "data/layouts/VerdanturfTown",
-  "data/layouts/PacifidlogTown",
-  "data/layouts/Route101",
-  "data/layouts/Route102",
-  "data/layouts/Route103",
-  "data/layouts/Route104",
-  "data/layouts/Route105",
-  "data/layouts/Route106",
-  "data/layouts/Route107",
-  "data/layouts/Route108",
-  "data/layouts/Route109",
-  "data/layouts/Route110",
-  "data/layouts/Route111",
-  "data/layouts/Route112",
-  "data/layouts/Route113",
-  "data/layouts/Route114",
-  "data/layouts/Route115",
-  "data/layouts/Route116",
-  "data/layouts/Route117",
-  "data/layouts/Route118",
-  "data/layouts/Route119",
-  "data/layouts/Route120",
-  "data/layouts/Route121",
-  "data/layouts/Route122",
-  "data/layouts/Route123",
-  "data/layouts/Route124",
-  "data/layouts/Route125",
-  "data/layouts/Route126",
-  "data/layouts/Route127",
-  "data/layouts/Route128",
-  "data/layouts/Route129",
-  "data/layouts/Route130_MirageIsland",
-  "data/layouts/Route131",
-  "data/layouts/Route132",
-  "data/layouts/Route133",
-  "data/layouts/Route134",
-  "data/layouts/Underwater_Route126",
-  "data/layouts/Underwater_Route127",
-  "data/layouts/Underwater_Route128",
-  "data/layouts/LittlerootTown_BrendansHouse_1F",
-  "data/layouts/LittlerootTown_BrendansHouse_2F",
-  "data/layouts/LittlerootTown_MaysHouse_1F",
-  "data/layouts/LittlerootTown_MaysHouse_2F",
-  "data/layouts/LittlerootTown_ProfessorBirchsLab",
-  "data/layouts/House1",
-  "data/layouts/House2",
-  "data/layouts/PokemonCenter_1F",
-  "data/layouts/PokemonCenter_2F",
-  "data/layouts/Mart",
-  "data/layouts/House3",
-  "data/layouts/DewfordTown_Gym",
-  "data/layouts/DewfordTown_Hall",
-  "data/layouts/House4",
-  "data/layouts/LavaridgeTown_HerbShop",
-  "data/layouts/LavaridgeTown_Gym_1F",
-  "data/layouts/LavaridgeTown_Gym_B1F",
-  "data/layouts/LavaridgeTown_PokemonCenter_1F",
-  "data/layouts/FallarborTown_LeftoverRSContestLobby",
-  "data/layouts/FallarborTown_LeftoverRSContestHall",
-  "data/layouts/LilycoveCity_House2",
-  "data/layouts/UnusedContestRoom1",
-  "data/layouts/VerdanturfTown_WandasHouse",
-  "data/layouts/PacifidlogTown_House1",
-  "data/layouts/PacifidlogTown_House2",
-  "data/layouts/PetalburgCity_Gym",
-  "data/layouts/HouseWithBed",
-  "data/layouts/SlateportCity_SternsShipyard_1F",
-  "data/layouts/SlateportCity_SternsShipyard_2F",
-  "data/layouts/UnusedContestRoom2",
-  "data/layouts/UnusedContestRoom3",
-  "data/layouts/SlateportCity_PokemonFanClub",
-  "data/layouts/SlateportCity_OceanicMuseum_1F",
-  "data/layouts/SlateportCity_OceanicMuseum_2F",
-  "data/layouts/Harbor",
-  "data/layouts/MauvilleCity_Gym",
-  "data/layouts/MauvilleCity_BikeShop",
-  "data/layouts/MauvilleCity_GameCorner",
-  "data/layouts/RustboroCity_DevonCorp_1F",
-  "data/layouts/RustboroCity_DevonCorp_2F",
-  "data/layouts/RustboroCity_Gym",
-  "data/layouts/RustboroCity_PokemonSchool",
-  "data/layouts/RustboroCity_House",
-  "data/layouts/RustboroCity_House1",
-  "data/layouts/RustboroCity_CuttersHouse",
-  "data/layouts/FortreeCity_House1",
-  "data/layouts/FortreeCity_Gym",
-  "data/layouts/FortreeCity_House2",
-  "data/layouts/Route104_MrBrineysHouse",
-  "data/layouts/LilycoveCity_LilycoveMuseum_1F",
-  "data/layouts/LilycoveCity_LilycoveMuseum_2F",
-  "data/layouts/LilycoveCity_ContestLobby",
-  "data/layouts/LilycoveCity_ContestHall",
-  "data/layouts/LilycoveCity_PokemonTrainerFanClub",
-  "data/layouts/MossdeepCity_Gym",
-  "data/layouts/SootopolisCity_Gym_1F",
-  "data/layouts/SootopolisCity_Gym_B1F",
-  "data/layouts/EverGrandeCity_SidneysRoom",
-  "data/layouts/EverGrandeCity_PhoebesRoom",
-  "data/layouts/EverGrandeCity_GlaciasRoom",
-  "data/layouts/EverGrandeCity_DrakesRoom",
-  "data/layouts/EverGrandeCity_ChampionsRoom",
-  "data/layouts/EverGrandeCity_ShortHall",
-  "data/layouts/Route104_PrettyPetalFlowerShop",
-  "data/layouts/CableCarStation",
-  "data/layouts/Route114_FossilManiacsHouse",
-  "data/layouts/Route114_FossilManiacsTunnel",
-  "data/layouts/Route114_LanettesHouse",
-  "data/layouts/Route116_TunnelersRestHouse",
-  "data/layouts/Route117_PokemonDayCare",
-  "data/layouts/Route121_SafariZoneEntrance",
-  "data/layouts/MeteorFalls_1F_1R",
-  "data/layouts/MeteorFalls_1F_2R",
-  "data/layouts/MeteorFalls_B1F_1R",
-  "data/layouts/MeteorFalls_B1F_2R",
-  "data/layouts/RusturfTunnel",
-  "data/layouts/Underwater_SootopolisCity",
-  "data/layouts/DesertRuins",
-  "data/layouts/GraniteCave_1F",
-  "data/layouts/GraniteCave_B1F",
-  "data/layouts/GraniteCave_B2F",
-  "data/layouts/PetalburgWoods",
-  "data/layouts/MtChimney",
-  "data/layouts/MtPyre_1F",
-  "data/layouts/MtPyre_2F",
-  "data/layouts/MtPyre_3F",
-  "data/layouts/MtPyre_4F",
-  "data/layouts/MtPyre_5F",
-  "data/layouts/MtPyre_6F",
-  "data/layouts/AquaHideout_1F",
-  "data/layouts/AquaHideout_B1F",
-  "data/layouts/AquaHideout_B2F",
-  "data/layouts/Underwater_SeafloorCavern",
-  "data/layouts/SeafloorCavern_Entrance",
-  "data/layouts/SeafloorCavern_Room1",
-  "data/layouts/SeafloorCavern_Room2",
-  "data/layouts/SeafloorCavern_Room3",
-  "data/layouts/SeafloorCavern_Room4",
-  "data/layouts/SeafloorCavern_Room5",
-  "data/layouts/SeafloorCavern_Room6",
-  "data/layouts/SeafloorCavern_Room7",
-  "data/layouts/SeafloorCavern_Room8",
-  "data/layouts/SeafloorCavern_Room9",
-  "data/layouts/CaveOfOrigin_Entrance",
-  "data/layouts/CaveOfOrigin_1F",
-  "data/layouts/CaveOfOrigin_UnusedRubySapphireMap1",
-  "data/layouts/CaveOfOrigin_UnusedRubySapphireMap2",
-  "data/layouts/CaveOfOrigin_UnusedRubySapphireMap3",
-  "data/layouts/CaveOfOrigin_B1F",
-  "data/layouts/VictoryRoad_1F",
-  "data/layouts/ShoalCave_LowTideEntranceRoom",
-  "data/layouts/ShoalCave_LowTideInnerRoom",
-  "data/layouts/ShoalCave_LowTideStairsRoom",
-  "data/layouts/ShoalCave_LowTideLowerRoom",
-  "data/layouts/ShoalCave_HighTideEntranceRoom",
-  "data/layouts/ShoalCave_HighTideInnerRoom",
-  "data/layouts/UnusedCave1",
-  "data/layouts/UnusedCave2",
-  "data/layouts/UnusedCave3",
-  "data/layouts/UnusedCave4",
-  "data/layouts/UnusedCave5",
-  "data/layouts/UnusedCave6",
-  "data/layouts/UnusedCave7",
-  "data/layouts/UnusedCave8",
-  "data/layouts/UnusedCave9",
-  "data/layouts/UnusedCave10",
-  "data/layouts/UnusedCave11",
-  "data/layouts/UnusedCave12",
-  "data/layouts/UnusedCave13",
-  "data/layouts/UnusedCave14",
-  "data/layouts/NewMauville_Entrance",
-  "data/layouts/NewMauville_Inside",
-  "data/layouts/AbandonedShip_Deck",
-  "data/layouts/AbandonedShip_Corridors_1F",
-  "data/layouts/AbandonedShip_Rooms_1F",
-  "data/layouts/AbandonedShip_Corridors_B1F",
-  "data/layouts/AbandonedShip_Rooms_B1F",
-  "data/layouts/AbandonedShip_Rooms2_B1F",
-  "data/layouts/AbandonedShip_Underwater1",
-  "data/layouts/AbandonedShip_Room_B1F",
-  "data/layouts/AbandonedShip_Rooms2_1F",
-  "data/layouts/AbandonedShip_CaptainsOffice",
-  "data/layouts/AbandonedShip_Underwater2",
-  "data/layouts/SecretBase_RedCave1",
-  "data/layouts/SecretBase_BrownCave1",
-  "data/layouts/SecretBase_BlueCave1",
-  "data/layouts/SecretBase_YellowCave1",
-  "data/layouts/SecretBase_Tree1",
-  "data/layouts/SecretBase_Shrub1",
-  "data/layouts/SecretBase_RedCave2",
-  "data/layouts/SecretBase_BrownCave2",
-  "data/layouts/SecretBase_BlueCave2",
-  "data/layouts/SecretBase_YellowCave2",
-  "data/layouts/SecretBase_Tree2",
-  "data/layouts/SecretBase_Shrub2",
-  "data/layouts/SecretBase_RedCave3",
-  "data/layouts/SecretBase_BrownCave3",
-  "data/layouts/SecretBase_BlueCave3",
-  "data/layouts/SecretBase_YellowCave3",
-  "data/layouts/SecretBase_Tree3",
-  "data/layouts/SecretBase_Shrub3",
-  "data/layouts/SecretBase_RedCave4",
-  "data/layouts/SecretBase_BrownCave4",
-  "data/layouts/SecretBase_BlueCave4",
-  "data/layouts/SecretBase_YellowCave4",
-  "data/layouts/SecretBase_Tree4",
-  "data/layouts/SecretBase_Shrub4",
-  "data/layouts/BattleColosseum_2P",
-  "data/layouts/TradeCenter",
-  "data/layouts/RecordCorner",
-  "data/layouts/BattleColosseum_4P",
-  "data/layouts/ContestHall",
-  "data/layouts/UnusedContestHall1",
-  "data/layouts/UnusedContestHall2",
-  "data/layouts/UnusedContestHall3",
-  "data/layouts/UnusedContestHall4",
-  "data/layouts/UnusedContestHall5",
-  "data/layouts/UnusedContestHall6",
-  "data/layouts/ContestHallBeauty",
-  "data/layouts/ContestHallTough",
-  "data/layouts/ContestHallCool",
-  "data/layouts/ContestHallSmart",
-  "data/layouts/ContestHallCute",
-  "data/layouts/InsideOfTruck",
-  "data/layouts/SafariZone_Northwest",
-  "data/layouts/SafariZone_North",
-  "data/layouts/SafariZone_Southwest",
-  "data/layouts/SafariZone_South",
-  "data/layouts/UnusedOutdoorArea",
-  "data/layouts/Route109_SeashoreHouse",
-  "data/layouts/Route110_TrickHouseEntrance",
-  "data/layouts/Route110_TrickHouseEnd",
-  "data/layouts/Route110_TrickHouseCorridor",
-  "data/layouts/Route110_TrickHousePuzzle1",
-  "data/layouts/Route110_TrickHousePuzzle2",
-  "data/layouts/Route110_TrickHousePuzzle3",
-  "data/layouts/Route110_TrickHousePuzzle4",
-  "data/layouts/Route110_TrickHousePuzzle5",
-  "data/layouts/Route110_TrickHousePuzzle6",
-  "data/layouts/Route110_TrickHousePuzzle7",
-  "data/layouts/Route110_TrickHousePuzzle8",
-  "data/layouts/FortreeCity_DecorationShop",
-  "data/layouts/Route110_SeasideCyclingRoadEntrance",
-  "data/layouts/LilycoveCity_DepartmentStore_1F",
-  "data/layouts/LilycoveCity_DepartmentStore_2F",
-  "data/layouts/LilycoveCity_DepartmentStore_3F",
-  "data/layouts/LilycoveCity_DepartmentStore_4F",
-  "data/layouts/LilycoveCity_DepartmentStore_5F",
-  "data/layouts/LilycoveCity_DepartmentStoreRooftop",
-  "data/layouts/Route130",
-  "data/layouts/BattleFrontier_BattleTowerLobby",
-  "data/layouts/BattleFrontier_OutsideWest",
-  "data/layouts/BattleElevator",
-  "data/layouts/BattleFrontier_BattleTowerCorridor",
-  "data/layouts/BattleFrontier_BattleTowerBattleRoom",
-  "data/layouts/RustboroCity_DevonCorp_3F",
-  "data/layouts/EverGrandeCity_PokemonLeague_1F",
-  "data/layouts/Route119_WeatherInstitute_1F",
-  "data/layouts/Route119_WeatherInstitute_2F",
-  "data/layouts/LilycoveCity_DepartmentStoreElevator",
-  "data/layouts/Underwater_Route124",
-  "data/layouts/MossdeepCity_SpaceCenter_1F",
-  "data/layouts/MossdeepCity_SpaceCenter_2F",
-  "data/layouts/SSTidalCorridor",
-  "data/layouts/SSTidalLowerDeck",
-  "data/layouts/SSTidalRooms",
-  "data/layouts/IslandCave",
-  "data/layouts/AncientTomb",
-  "data/layouts/Underwater_Route134",
-  "data/layouts/Underwater_SealedChamber",
-  "data/layouts/SealedChamber_OuterRoom",
-  "data/layouts/VictoryRoad_B1F",
-  "data/layouts/VictoryRoad_B2F",
-  "data/layouts/Route104_Prototype",
-  "data/layouts/GraniteCave_StevensRoom",
-  "data/layouts/AbandonedShip_HiddenFloorCorridors",
-  "data/layouts/SouthernIsland_Exterior",
-  "data/layouts/SouthernIsland_Interior",
-  "data/layouts/JaggedPass",
-  "data/layouts/FieryPath",
-  "data/layouts/RustboroCity_Flat2_1F",
-  "data/layouts/RustboroCity_Flat2_2F",
-  "data/layouts/RustboroCity_Flat2_3F",
-  "data/layouts/SootopolisCity_LotadAndSeedotHouse",
-  "data/layouts/EverGrandeCity_HallOfFame",
-  "data/layouts/LilycoveCity_CoveLilyMotel_1F",
-  "data/layouts/LilycoveCity_CoveLilyMotel_2F",
-  "data/layouts/Route124_DivingTreasureHuntersHouse",
-  "data/layouts/MtPyre_Exterior",
-  "data/layouts/MtPyre_Summit",
-  "data/layouts/SealedChamber_InnerRoom",
-  "data/layouts/MossdeepCity_GameCorner_1F",
-  "data/layouts/MossdeepCity_GameCorner_B1F",
-  "data/layouts/SootopolisCity_House1",
-  "data/layouts/SootopolisCity_House2",
-  "data/layouts/SootopolisCity_House3",
-  "data/layouts/AbandonedShip_HiddenFloorRooms",
-  "data/layouts/ScorchedSlab",
-  "data/layouts/CaveOfOrigin_Unused_B4F_Lava",
-  "data/layouts/RustboroCity_Flat1_1F",
-  "data/layouts/RustboroCity_Flat1_2F",
-  "data/layouts/EverGrandeCity_Hall4",
-  "data/layouts/AquaHideout_UnusedRubyMap1",
-  "data/layouts/AquaHideout_UnusedRubyMap2",
-  "data/layouts/AquaHideout_UnusedRubyMap3",
-  "data/layouts/Route131_SkyPillar",
-  "data/layouts/SkyPillar_Entrance",
-  "data/layouts/SkyPillar_Outside",
-  "data/layouts/SkyPillar_1F",
-  "data/layouts/SkyPillar_2F",
-  "data/layouts/SkyPillar_3F",
-  "data/layouts/SkyPillar_4F",
-  "data/layouts/SeafloorCavern_Room9_Lava",
-  "data/layouts/MossdeepCity_StevensHouse",
-  "data/layouts/ShoalCave_LowTideIceRoom",
-  "data/layouts/SafariZone_RestHouse",
-  "data/layouts/SkyPillar_5F",
-  "data/layouts/SkyPillar_Top",
-  "data/layouts/BattleFrontier_BattleDomeLobby",
-  "data/layouts/BattleFrontier_BattleDomeCorridor",
-  "data/layouts/BattleFrontier_BattleDomePreBattleRoom",
-  "data/layouts/BattleFrontier_BattleDomeBattleRoom",
-  "data/layouts/MagmaHideout_1F",
-  "data/layouts/MagmaHideout_2F_1R",
-  "data/layouts/MagmaHideout_2F_2R",
-  "data/layouts/MagmaHideout_3F_1R",
-  "data/layouts/MagmaHideout_3F_2R",
-  "data/layouts/MagmaHideout_4F",
-  "data/layouts/BattleFrontier_BattlePalaceLobby",
-  "data/layouts/BattleFrontier_BattlePalaceCorridor",
-  "data/layouts/BattleFrontier_BattlePalaceBattleRoom",
-  "data/layouts/BattleFrontier_OutsideEast",
-  "data/layouts/BattleFrontier_BattleFactoryLobby",
-  "data/layouts/BattleFrontier_BattleFactoryPreBattleRoom",
-  "data/layouts/BattleFrontier_BattleFactoryBattleRoom",
-  "data/layouts/BattleFrontier_BattlePikeLobby",
-  "data/layouts/BattleFrontier_BattlePikeCorridor",
-  "data/layouts/BattleFrontier_BattlePikeThreePathRoom",
-  "data/layouts/BattleFrontier_BattlePikeRoomNormal",
-  "data/layouts/BattleFrontier_BattlePikeRoomFinal",
-  "data/layouts/BattleFrontier_BattleArenaLobby",
-  "data/layouts/BattleFrontier_BattleArenaCorridor",
-  "data/layouts/BattleFrontier_BattleArenaBattleRoom",
-  "data/layouts/SootopolisCity_LegendsBattle",
-  "data/layouts/BattleFrontier_BattlePikeRoomWildMons",
-  "data/layouts/BattleFrontier_BattlePikeRoomUnused",
-  "data/layouts/BattleFrontier_BattlePyramidLobby",
-  "data/layouts/BattleFrontier_BattlePyramidFloor",
-  "data/layouts/BattlePyramidSquare01",
-  "data/layouts/BattlePyramidSquare02",
-  "data/layouts/BattlePyramidSquare03",
-  "data/layouts/BattlePyramidSquare04",
-  "data/layouts/BattlePyramidSquare05",
-  "data/layouts/BattlePyramidSquare06",
-  "data/layouts/BattlePyramidSquare07",
-  "data/layouts/BattlePyramidSquare08",
-  "data/layouts/BattlePyramidSquare09",
-  "data/layouts/BattlePyramidSquare10",
-  "data/layouts/BattlePyramidSquare11",
-  "data/layouts/BattlePyramidSquare12",
-  "data/layouts/BattlePyramidSquare13",
-  "data/layouts/BattlePyramidSquare14",
-  "data/layouts/BattlePyramidSquare15",
-  "data/layouts/BattlePyramidSquare16",
-  "data/layouts/BattleFrontier_BattlePyramidTop",
-  "data/layouts/MagmaHideout_3F_3R",
-  "data/layouts/MagmaHideout_2F_3R",
-  "data/layouts/MirageTower_1F",
-  "data/layouts/MirageTower_2F",
-  "data/layouts/MirageTower_3F",
-  "data/layouts/BattleTentLobby",
-  "data/layouts/BattleTentCorridor",
-  "data/layouts/BattleTentBattleRoom",
-  "data/layouts/VerdanturfTown_BattleTentBattleRoom",
-  "data/layouts/MirageTower_4F",
-  "data/layouts/DesertUnderpass",
-  "data/layouts/BattleFrontier_BattleTowerMultiPartnerRoom",
-  "data/layouts/BattleFrontier_BattleTowerMultiCorridor",
-  "data/layouts/Route111_NoMirageTower",
-  "data/layouts/UnionRoom",
-  "data/layouts/SafariZone_Northeast",
-  "data/layouts/SafariZone_Southeast",
-  "data/layouts/BattleFrontier_RankingHall",
-  "data/layouts/BattleFrontier_Lounge1",
-  "data/layouts/BattleFrontier_ExchangeServiceCorner",
-  "data/layouts/BattleFrontier_ReceptionGate",
-  "data/layouts/ArtisanCave_B1F",
-  "data/layouts/ArtisanCave_1F",
-  "data/layouts/FarawayIsland_Entrance",
-  "data/layouts/FarawayIsland_Interior",
-  "data/layouts/BirthIsland_Exterior",
-  "data/layouts/IslandHarbor",
-  "data/layouts/Underwater_MarineCave",
-  "data/layouts/MarineCave_Entrance",
-  "data/layouts/TerraCave_Entrance",
-  "data/layouts/TerraCave_End",
-  "data/layouts/Underwater_Route105",
-  "data/layouts/Underwater_Route125",
-  "data/layouts/Underwater_Route129",
-  "data/layouts/MarineCave_End",
-  "data/layouts/TrainerHill_Entrance",
-  "data/layouts/TrainerHill_1F",
-  "data/layouts/TrainerHill_2F",
-  "data/layouts/TrainerHill_3F",
-  "data/layouts/TrainerHill_4F",
-  "data/layouts/TrainerHill_Roof",
-  "data/layouts/AlteringCave",
-  "data/layouts/NavelRock_Exterior",
-  "data/layouts/NavelRock_Entrance",
-  "data/layouts/NavelRock_Top",
-  "data/layouts/NavelRock_Bottom",
-  "data/layouts/NavelRock_LadderRoom1",
-  "data/layouts/NavelRock_LadderRoom2",
-  "data/layouts/NavelRock_B1F",
-  "data/layouts/NavelRock_Fork",
-  "data/layouts/BattleFrontier_Lounge2",
-  "data/layouts/BattleFrontier_ScottsHouse",
-  "data/layouts/MeteorFalls_StevensCave",
-  "data/layouts/LittlerootTown_ProfessorBirchsLabWithTable",
-  "data/layouts/SkyPillar_1F_Clean",
-  "data/layouts/SkyPillar_2F_Clean",
-  "data/layouts/SkyPillar_3F_Clean",
-  "data/layouts/SkyPillar_4F_Clean",
-  "data/layouts/SkyPillar_5F_Clean",
-  "data/layouts/SkyPillar_Top_Clean",
-  "data/layouts/SootopolisCity_MysteryEventsHouse_1F",
-  "data/layouts/SootopolisCity_MysteryEventsHouse_B1F",
-  "data/layouts/SootopolisCity_MysteryEventsHouse_1F_StairsUnblocked"
-]
+{
+  "layouts": [
+    {
+      "id": "LAYOUT_PETALBURG_CITY",
+      "name": "PetalburgCity"
+    },
+    {
+      "id": "LAYOUT_SLATEPORT_CITY",
+      "name": "SlateportCity"
+    },
+    {
+      "id": "LAYOUT_MAUVILLE_CITY",
+      "name": "MauvilleCity"
+    },
+    {
+      "id": "LAYOUT_RUSTBORO_CITY",
+      "name": "RustboroCity"
+    },
+    {
+      "id": "LAYOUT_FORTREE_CITY",
+      "name": "FortreeCity"
+    },
+    {
+      "id": "LAYOUT_LILYCOVE_CITY",
+      "name": "LilycoveCity"
+    },
+    {
+      "id": "LAYOUT_MOSSDEEP_CITY",
+      "name": "MossdeepCity"
+    },
+    {
+      "id": "LAYOUT_SOOTOPOLIS_CITY",
+      "name": "SootopolisCity"
+    },
+    {
+      "id": "LAYOUT_EVER_GRANDE_CITY",
+      "name": "EverGrandeCity"
+    },
+    {
+      "id": "LAYOUT_LITTLEROOT_TOWN",
+      "name": "LittlerootTown"
+    },
+    {
+      "id": "LAYOUT_OLDALE_TOWN",
+      "name": "OldaleTown"
+    },
+    {
+      "id": "LAYOUT_DEWFORD_TOWN",
+      "name": "DewfordTown"
+    },
+    {
+      "id": "LAYOUT_LAVARIDGE_TOWN",
+      "name": "LavaridgeTown"
+    },
+    {
+      "id": "LAYOUT_FALLARBOR_TOWN",
+      "name": "FallarborTown"
+    },
+    {
+      "id": "LAYOUT_VERDANTURF_TOWN",
+      "name": "VerdanturfTown"
+    },
+    {
+      "id": "LAYOUT_PACIFIDLOG_TOWN",
+      "name": "PacifidlogTown"
+    },
+    {
+      "id": "LAYOUT_ROUTE101",
+      "name": "Route101"
+    },
+    {
+      "id": "LAYOUT_ROUTE102",
+      "name": "Route102"
+    },
+    {
+      "id": "LAYOUT_ROUTE103",
+      "name": "Route103"
+    },
+    {
+      "id": "LAYOUT_ROUTE104",
+      "name": "Route104"
+    },
+    {
+      "id": "LAYOUT_ROUTE105",
+      "name": "Route105"
+    },
+    {
+      "id": "LAYOUT_ROUTE106",
+      "name": "Route106"
+    },
+    {
+      "id": "LAYOUT_ROUTE107",
+      "name": "Route107"
+    },
+    {
+      "id": "LAYOUT_ROUTE108",
+      "name": "Route108"
+    },
+    {
+      "id": "LAYOUT_ROUTE109",
+      "name": "Route109"
+    },
+    {
+      "id": "LAYOUT_ROUTE110",
+      "name": "Route110"
+    },
+    {
+      "id": "LAYOUT_ROUTE111",
+      "name": "Route111"
+    },
+    {
+      "id": "LAYOUT_ROUTE112",
+      "name": "Route112"
+    },
+    {
+      "id": "LAYOUT_ROUTE113",
+      "name": "Route113"
+    },
+    {
+      "id": "LAYOUT_ROUTE114",
+      "name": "Route114"
+    },
+    {
+      "id": "LAYOUT_ROUTE115",
+      "name": "Route115"
+    },
+    {
+      "id": "LAYOUT_ROUTE116",
+      "name": "Route116"
+    },
+    {
+      "id": "LAYOUT_ROUTE117",
+      "name": "Route117"
+    },
+    {
+      "id": "LAYOUT_ROUTE118",
+      "name": "Route118"
+    },
+    {
+      "id": "LAYOUT_ROUTE119",
+      "name": "Route119"
+    },
+    {
+      "id": "LAYOUT_ROUTE120",
+      "name": "Route120"
+    },
+    {
+      "id": "LAYOUT_ROUTE121",
+      "name": "Route121"
+    },
+    {
+      "id": "LAYOUT_ROUTE122",
+      "name": "Route122"
+    },
+    {
+      "id": "LAYOUT_ROUTE123",
+      "name": "Route123"
+    },
+    {
+      "id": "LAYOUT_ROUTE124",
+      "name": "Route124"
+    },
+    {
+      "id": "LAYOUT_ROUTE125",
+      "name": "Route125"
+    },
+    {
+      "id": "LAYOUT_ROUTE126",
+      "name": "Route126"
+    },
+    {
+      "id": "LAYOUT_ROUTE127",
+      "name": "Route127"
+    },
+    {
+      "id": "LAYOUT_ROUTE128",
+      "name": "Route128"
+    },
+    {
+      "id": "LAYOUT_ROUTE129",
+      "name": "Route129"
+    },
+    {
+      "id": "LAYOUT_ROUTE130_MIRAGE_ISLAND",
+      "name": "Route130_MirageIsland"
+    },
+    {
+      "id": "LAYOUT_ROUTE131",
+      "name": "Route131"
+    },
+    {
+      "id": "LAYOUT_ROUTE132",
+      "name": "Route132"
+    },
+    {
+      "id": "LAYOUT_ROUTE133",
+      "name": "Route133"
+    },
+    {
+      "id": "LAYOUT_ROUTE134",
+      "name": "Route134"
+    },
+    {
+      "id": "LAYOUT_UNDERWATER_ROUTE126",
+      "name": "Underwater_Route126"
+    },
+    {
+      "id": "LAYOUT_UNDERWATER_ROUTE127",
+      "name": "Underwater_Route127"
+    },
+    {
+      "id": "LAYOUT_UNDERWATER_ROUTE128",
+      "name": "Underwater_Route128"
+    },
+    {
+      "id": "LAYOUT_LITTLEROOT_TOWN_BRENDANS_HOUSE_1F",
+      "name": "LittlerootTown_BrendansHouse_1F"
+    },
+    {
+      "id": "LAYOUT_LITTLEROOT_TOWN_BRENDANS_HOUSE_2F",
+      "name": "LittlerootTown_BrendansHouse_2F"
+    },
+    {
+      "id": "LAYOUT_LITTLEROOT_TOWN_MAYS_HOUSE_1F",
+      "name": "LittlerootTown_MaysHouse_1F"
+    },
+    {
+      "id": "LAYOUT_LITTLEROOT_TOWN_MAYS_HOUSE_2F",
+      "name": "LittlerootTown_MaysHouse_2F"
+    },
+    {
+      "id": "LAYOUT_LITTLEROOT_TOWN_PROFESSOR_BIRCHS_LAB",
+      "name": "LittlerootTown_ProfessorBirchsLab"
+    },
+    {
+      "id": "LAYOUT_HOUSE1",
+      "name": "House1"
+    },
+    {
+      "id": "LAYOUT_HOUSE2",
+      "name": "House2"
+    },
+    {
+      "id": "LAYOUT_POKEMON_CENTER_1F",
+      "name": "PokemonCenter_1F"
+    },
+    {
+      "id": "LAYOUT_POKEMON_CENTER_2F",
+      "name": "PokemonCenter_2F"
+    },
+    {
+      "id": "LAYOUT_MART",
+      "name": "Mart"
+    },
+    {
+      "id": "LAYOUT_HOUSE3",
+      "name": "House3"
+    },
+    {
+      "id": "LAYOUT_DEWFORD_TOWN_GYM",
+      "name": "DewfordTown_Gym"
+    },
+    {
+      "id": "LAYOUT_DEWFORD_TOWN_HALL",
+      "name": "DewfordTown_Hall"
+    },
+    {
+      "id": "LAYOUT_HOUSE4",
+      "name": "House4"
+    },
+    {
+      "id": "LAYOUT_LAVARIDGE_TOWN_HERB_SHOP",
+      "name": "LavaridgeTown_HerbShop"
+    },
+    {
+      "id": "LAYOUT_LAVARIDGE_TOWN_GYM_1F",
+      "name": "LavaridgeTown_Gym_1F"
+    },
+    {
+      "id": "LAYOUT_LAVARIDGE_TOWN_GYM_B1F",
+      "name": "LavaridgeTown_Gym_B1F"
+    },
+    {
+      "id": "LAYOUT_LAVARIDGE_TOWN_POKEMON_CENTER_1F",
+      "name": "LavaridgeTown_PokemonCenter_1F"
+    },
+    {
+      "id": "LAYOUT_FALLARBOR_TOWN_LEFTOVER_RSCONTEST_LOBBY",
+      "name": "FallarborTown_LeftoverRSContestLobby"
+    },
+    {
+      "id": "LAYOUT_FALLARBOR_TOWN_LEFTOVER_RSCONTEST_HALL",
+      "name": "FallarborTown_LeftoverRSContestHall"
+    },
+    {
+      "id": "LAYOUT_LILYCOVE_CITY_HOUSE2",
+      "name": "LilycoveCity_House2"
+    },
+    {
+      "id": "LAYOUT_UNUSED_CONTEST_ROOM1",
+      "name": "UnusedContestRoom1"
+    },
+    {
+      "id": "LAYOUT_VERDANTURF_TOWN_WANDAS_HOUSE",
+      "name": "VerdanturfTown_WandasHouse"
+    },
+    {
+      "id": "LAYOUT_PACIFIDLOG_TOWN_HOUSE1",
+      "name": "PacifidlogTown_House1"
+    },
+    {
+      "id": "LAYOUT_PACIFIDLOG_TOWN_HOUSE2",
+      "name": "PacifidlogTown_House2"
+    },
+    {
+      "id": "LAYOUT_PETALBURG_CITY_GYM",
+      "name": "PetalburgCity_Gym"
+    },
+    {
+      "id": "LAYOUT_HOUSE_WITH_BED",
+      "name": "HouseWithBed"
+    },
+    {
+      "id": "LAYOUT_SLATEPORT_CITY_STERNS_SHIPYARD_1F",
+      "name": "SlateportCity_SternsShipyard_1F"
+    },
+    {
+      "id": "LAYOUT_SLATEPORT_CITY_STERNS_SHIPYARD_2F",
+      "name": "SlateportCity_SternsShipyard_2F"
+    },
+    {
+      "id": "LAYOUT_UNUSED_CONTEST_ROOM2",
+      "name": "UnusedContestRoom2"
+    },
+    {
+      "id": "LAYOUT_UNUSED_CONTEST_ROOM3",
+      "name": "UnusedContestRoom3"
+    },
+    {
+      "id": "LAYOUT_SLATEPORT_CITY_POKEMON_FAN_CLUB",
+      "name": "SlateportCity_PokemonFanClub"
+    },
+    {
+      "id": "LAYOUT_SLATEPORT_CITY_OCEANIC_MUSEUM_1F",
+      "name": "SlateportCity_OceanicMuseum_1F"
+    },
+    {
+      "id": "LAYOUT_SLATEPORT_CITY_OCEANIC_MUSEUM_2F",
+      "name": "SlateportCity_OceanicMuseum_2F"
+    },
+    {
+      "id": "LAYOUT_HARBOR",
+      "name": "Harbor"
+    },
+    {
+      "id": "LAYOUT_MAUVILLE_CITY_GYM",
+      "name": "MauvilleCity_Gym"
+    },
+    {
+      "id": "LAYOUT_MAUVILLE_CITY_BIKE_SHOP",
+      "name": "MauvilleCity_BikeShop"
+    },
+    {
+      "id": "LAYOUT_MAUVILLE_CITY_GAME_CORNER",
+      "name": "MauvilleCity_GameCorner"
+    },
+    {
+      "id": "LAYOUT_RUSTBORO_CITY_DEVON_CORP_1F",
+      "name": "RustboroCity_DevonCorp_1F"
+    },
+    {
+      "id": "LAYOUT_RUSTBORO_CITY_DEVON_CORP_2F",
+      "name": "RustboroCity_DevonCorp_2F"
+    },
+    {
+      "id": "LAYOUT_RUSTBORO_CITY_GYM",
+      "name": "RustboroCity_Gym"
+    },
+    {
+      "id": "LAYOUT_RUSTBORO_CITY_POKEMON_SCHOOL",
+      "name": "RustboroCity_PokemonSchool"
+    },
+    {
+      "id": "LAYOUT_RUSTBORO_CITY_HOUSE",
+      "name": "RustboroCity_House"
+    },
+    {
+      "id": "LAYOUT_RUSTBORO_CITY_HOUSE1",
+      "name": "RustboroCity_House1"
+    },
+    {
+      "id": "LAYOUT_RUSTBORO_CITY_CUTTERS_HOUSE",
+      "name": "RustboroCity_CuttersHouse"
+    },
+    {
+      "id": "LAYOUT_FORTREE_CITY_HOUSE1",
+      "name": "FortreeCity_House1"
+    },
+    {
+      "id": "LAYOUT_FORTREE_CITY_GYM",
+      "name": "FortreeCity_Gym"
+    },
+    {
+      "id": "LAYOUT_FORTREE_CITY_HOUSE2",
+      "name": "FortreeCity_House2"
+    },
+    {
+      "id": "LAYOUT_ROUTE104_MR_BRINEYS_HOUSE",
+      "name": "Route104_MrBrineysHouse"
+    },
+    {
+      "id": "LAYOUT_LILYCOVE_CITY_LILYCOVE_MUSEUM_1F",
+      "name": "LilycoveCity_LilycoveMuseum_1F"
+    },
+    {
+      "id": "LAYOUT_LILYCOVE_CITY_LILYCOVE_MUSEUM_2F",
+      "name": "LilycoveCity_LilycoveMuseum_2F"
+    },
+    {
+      "id": "LAYOUT_LILYCOVE_CITY_CONTEST_LOBBY",
+      "name": "LilycoveCity_ContestLobby"
+    },
+    {
+      "id": "LAYOUT_LILYCOVE_CITY_CONTEST_HALL",
+      "name": "LilycoveCity_ContestHall"
+    },
+    {
+      "id": "LAYOUT_LILYCOVE_CITY_POKEMON_TRAINER_FAN_CLUB",
+      "name": "LilycoveCity_PokemonTrainerFanClub"
+    },
+    {
+      "id": "LAYOUT_MOSSDEEP_CITY_GYM",
+      "name": "MossdeepCity_Gym"
+    },
+    {
+      "id": "LAYOUT_SOOTOPOLIS_CITY_GYM_1F",
+      "name": "SootopolisCity_Gym_1F"
+    },
+    {
+      "id": "LAYOUT_SOOTOPOLIS_CITY_GYM_B1F",
+      "name": "SootopolisCity_Gym_B1F"
+    },
+    {
+      "id": "LAYOUT_EVER_GRANDE_CITY_SIDNEYS_ROOM",
+      "name": "EverGrandeCity_SidneysRoom"
+    },
+    {
+      "id": "LAYOUT_EVER_GRANDE_CITY_PHOEBES_ROOM",
+      "name": "EverGrandeCity_PhoebesRoom"
+    },
+    {
+      "id": "LAYOUT_EVER_GRANDE_CITY_GLACIAS_ROOM",
+      "name": "EverGrandeCity_GlaciasRoom"
+    },
+    {
+      "id": "LAYOUT_EVER_GRANDE_CITY_DRAKES_ROOM",
+      "name": "EverGrandeCity_DrakesRoom"
+    },
+    {
+      "id": "LAYOUT_EVER_GRANDE_CITY_CHAMPIONS_ROOM",
+      "name": "EverGrandeCity_ChampionsRoom"
+    },
+    {
+      "id": "LAYOUT_EVER_GRANDE_CITY_SHORT_HALL",
+      "name": "EverGrandeCity_ShortHall"
+    },
+    {
+      "id": "LAYOUT_ROUTE104_PRETTY_PETAL_FLOWER_SHOP",
+      "name": "Route104_PrettyPetalFlowerShop"
+    },
+    {
+      "id": "LAYOUT_CABLE_CAR_STATION",
+      "name": "CableCarStation"
+    },
+    {
+      "id": "LAYOUT_ROUTE114_FOSSIL_MANIACS_HOUSE",
+      "name": "Route114_FossilManiacsHouse"
+    },
+    {
+      "id": "LAYOUT_ROUTE114_FOSSIL_MANIACS_TUNNEL",
+      "name": "Route114_FossilManiacsTunnel"
+    },
+    {
+      "id": "LAYOUT_ROUTE114_LANETTES_HOUSE",
+      "name": "Route114_LanettesHouse"
+    },
+    {
+      "id": "LAYOUT_ROUTE116_TUNNELERS_REST_HOUSE",
+      "name": "Route116_TunnelersRestHouse"
+    },
+    {
+      "id": "LAYOUT_ROUTE117_POKEMON_DAY_CARE",
+      "name": "Route117_PokemonDayCare"
+    },
+    {
+      "id": "LAYOUT_ROUTE121_SAFARI_ZONE_ENTRANCE",
+      "name": "Route121_SafariZoneEntrance"
+    },
+    {
+      "id": "LAYOUT_METEOR_FALLS_1F_1R",
+      "name": "MeteorFalls_1F_1R"
+    },
+    {
+      "id": "LAYOUT_METEOR_FALLS_1F_2R",
+      "name": "MeteorFalls_1F_2R"
+    },
+    {
+      "id": "LAYOUT_METEOR_FALLS_B1F_1R",
+      "name": "MeteorFalls_B1F_1R"
+    },
+    {
+      "id": "LAYOUT_METEOR_FALLS_B1F_2R",
+      "name": "MeteorFalls_B1F_2R"
+    },
+    {
+      "id": "LAYOUT_RUSTURF_TUNNEL",
+      "name": "RusturfTunnel"
+    },
+    {
+      "id": "LAYOUT_UNDERWATER_SOOTOPOLIS_CITY",
+      "name": "Underwater_SootopolisCity"
+    },
+    {
+      "id": "LAYOUT_DESERT_RUINS",
+      "name": "DesertRuins"
+    },
+    {
+      "id": "LAYOUT_GRANITE_CAVE_1F",
+      "name": "GraniteCave_1F"
+    },
+    {
+      "id": "LAYOUT_GRANITE_CAVE_B1F",
+      "name": "GraniteCave_B1F"
+    },
+    {
+      "id": "LAYOUT_GRANITE_CAVE_B2F",
+      "name": "GraniteCave_B2F"
+    },
+    {
+      "id": "LAYOUT_PETALBURG_WOODS",
+      "name": "PetalburgWoods"
+    },
+    {
+      "id": "LAYOUT_MT_CHIMNEY",
+      "name": "MtChimney"
+    },
+    {
+      "id": "LAYOUT_MT_PYRE_1F",
+      "name": "MtPyre_1F"
+    },
+    {
+      "id": "LAYOUT_MT_PYRE_2F",
+      "name": "MtPyre_2F"
+    },
+    {
+      "id": "LAYOUT_MT_PYRE_3F",
+      "name": "MtPyre_3F"
+    },
+    {
+      "id": "LAYOUT_MT_PYRE_4F",
+      "name": "MtPyre_4F"
+    },
+    {
+      "id": "LAYOUT_MT_PYRE_5F",
+      "name": "MtPyre_5F"
+    },
+    {
+      "id": "LAYOUT_MT_PYRE_6F",
+      "name": "MtPyre_6F"
+    },
+    {
+      "id": "LAYOUT_AQUA_HIDEOUT_1F",
+      "name": "AquaHideout_1F"
+    },
+    {
+      "id": "LAYOUT_AQUA_HIDEOUT_B1F",
+      "name": "AquaHideout_B1F"
+    },
+    {
+      "id": "LAYOUT_AQUA_HIDEOUT_B2F",
+      "name": "AquaHideout_B2F"
+    },
+    {
+      "id": "LAYOUT_UNDERWATER_SEAFLOOR_CAVERN",
+      "name": "Underwater_SeafloorCavern"
+    },
+    {
+      "id": "LAYOUT_SEAFLOOR_CAVERN_ENTRANCE",
+      "name": "SeafloorCavern_Entrance"
+    },
+    {
+      "id": "LAYOUT_SEAFLOOR_CAVERN_ROOM1",
+      "name": "SeafloorCavern_Room1"
+    },
+    {
+      "id": "LAYOUT_SEAFLOOR_CAVERN_ROOM2",
+      "name": "SeafloorCavern_Room2"
+    },
+    {
+      "id": "LAYOUT_SEAFLOOR_CAVERN_ROOM3",
+      "name": "SeafloorCavern_Room3"
+    },
+    {
+      "id": "LAYOUT_SEAFLOOR_CAVERN_ROOM4",
+      "name": "SeafloorCavern_Room4"
+    },
+    {
+      "id": "LAYOUT_SEAFLOOR_CAVERN_ROOM5",
+      "name": "SeafloorCavern_Room5"
+    },
+    {
+      "id": "LAYOUT_SEAFLOOR_CAVERN_ROOM6",
+      "name": "SeafloorCavern_Room6"
+    },
+    {
+      "id": "LAYOUT_SEAFLOOR_CAVERN_ROOM7",
+      "name": "SeafloorCavern_Room7"
+    },
+    {
+      "id": "LAYOUT_SEAFLOOR_CAVERN_ROOM8",
+      "name": "SeafloorCavern_Room8"
+    },
+    {
+      "id": "LAYOUT_SEAFLOOR_CAVERN_ROOM9",
+      "name": "SeafloorCavern_Room9"
+    },
+    {
+      "id": "LAYOUT_CAVE_OF_ORIGIN_ENTRANCE",
+      "name": "CaveOfOrigin_Entrance"
+    },
+    {
+      "id": "LAYOUT_CAVE_OF_ORIGIN_1F",
+      "name": "CaveOfOrigin_1F"
+    },
+    {
+      "id": "LAYOUT_CAVE_OF_ORIGIN_UNUSED_RUBY_SAPPHIRE_MAP1",
+      "name": "CaveOfOrigin_UnusedRubySapphireMap1"
+    },
+    {
+      "id": "LAYOUT_CAVE_OF_ORIGIN_UNUSED_RUBY_SAPPHIRE_MAP2",
+      "name": "CaveOfOrigin_UnusedRubySapphireMap2"
+    },
+    {
+      "id": "LAYOUT_CAVE_OF_ORIGIN_UNUSED_RUBY_SAPPHIRE_MAP3",
+      "name": "CaveOfOrigin_UnusedRubySapphireMap3"
+    },
+    {
+      "id": "LAYOUT_CAVE_OF_ORIGIN_B1F",
+      "name": "CaveOfOrigin_B1F"
+    },
+    {
+      "id": "LAYOUT_VICTORY_ROAD_1F",
+      "name": "VictoryRoad_1F"
+    },
+    {
+      "id": "LAYOUT_SHOAL_CAVE_LOW_TIDE_ENTRANCE_ROOM",
+      "name": "ShoalCave_LowTideEntranceRoom"
+    },
+    {
+      "id": "LAYOUT_SHOAL_CAVE_LOW_TIDE_INNER_ROOM",
+      "name": "ShoalCave_LowTideInnerRoom"
+    },
+    {
+      "id": "LAYOUT_SHOAL_CAVE_LOW_TIDE_STAIRS_ROOM",
+      "name": "ShoalCave_LowTideStairsRoom"
+    },
+    {
+      "id": "LAYOUT_SHOAL_CAVE_LOW_TIDE_LOWER_ROOM",
+      "name": "ShoalCave_LowTideLowerRoom"
+    },
+    {
+      "id": "LAYOUT_SHOAL_CAVE_HIGH_TIDE_ENTRANCE_ROOM",
+      "name": "ShoalCave_HighTideEntranceRoom"
+    },
+    {
+      "id": "LAYOUT_SHOAL_CAVE_HIGH_TIDE_INNER_ROOM",
+      "name": "ShoalCave_HighTideInnerRoom"
+    },
+    {
+      "id": "LAYOUT_UNUSED_CAVE1",
+      "name": "UnusedCave1"
+    },
+    {
+      "id": "LAYOUT_UNUSED_CAVE2",
+      "name": "UnusedCave2"
+    },
+    {
+      "id": "LAYOUT_UNUSED_CAVE3",
+      "name": "UnusedCave3"
+    },
+    {
+      "id": "LAYOUT_UNUSED_CAVE4",
+      "name": "UnusedCave4"
+    },
+    {
+      "id": "LAYOUT_UNUSED_CAVE5",
+      "name": "UnusedCave5"
+    },
+    {
+      "id": "LAYOUT_UNUSED_CAVE6",
+      "name": "UnusedCave6"
+    },
+    {
+      "id": "LAYOUT_UNUSED_CAVE7",
+      "name": "UnusedCave7"
+    },
+    {
+      "id": "LAYOUT_UNUSED_CAVE8",
+      "name": "UnusedCave8"
+    },
+    {
+      "id": "LAYOUT_UNUSED_CAVE9",
+      "name": "UnusedCave9"
+    },
+    {
+      "id": "LAYOUT_UNUSED_CAVE10",
+      "name": "UnusedCave10"
+    },
+    {
+      "id": "LAYOUT_UNUSED_CAVE11",
+      "name": "UnusedCave11"
+    },
+    {
+      "id": "LAYOUT_UNUSED_CAVE12",
+      "name": "UnusedCave12"
+    },
+    {
+      "id": "LAYOUT_UNUSED_CAVE13",
+      "name": "UnusedCave13"
+    },
+    {
+      "id": "LAYOUT_UNUSED_CAVE14",
+      "name": "UnusedCave14"
+    },
+    {
+      "id": "LAYOUT_NEW_MAUVILLE_ENTRANCE",
+      "name": "NewMauville_Entrance"
+    },
+    {
+      "id": "LAYOUT_NEW_MAUVILLE_INSIDE",
+      "name": "NewMauville_Inside"
+    },
+    {
+      "id": "LAYOUT_ABANDONED_SHIP_DECK",
+      "name": "AbandonedShip_Deck"
+    },
+    {
+      "id": "LAYOUT_ABANDONED_SHIP_CORRIDORS_1F",
+      "name": "AbandonedShip_Corridors_1F"
+    },
+    {
+      "id": "LAYOUT_ABANDONED_SHIP_ROOMS_1F",
+      "name": "AbandonedShip_Rooms_1F"
+    },
+    {
+      "id": "LAYOUT_ABANDONED_SHIP_CORRIDORS_B1F",
+      "name": "AbandonedShip_Corridors_B1F"
+    },
+    {
+      "id": "LAYOUT_ABANDONED_SHIP_ROOMS_B1F",
+      "name": "AbandonedShip_Rooms_B1F"
+    },
+    {
+      "id": "LAYOUT_ABANDONED_SHIP_ROOMS2_B1F",
+      "name": "AbandonedShip_Rooms2_B1F"
+    },
+    {
+      "id": "LAYOUT_ABANDONED_SHIP_UNDERWATER1",
+      "name": "AbandonedShip_Underwater1"
+    },
+    {
+      "id": "LAYOUT_ABANDONED_SHIP_ROOM_B1F",
+      "name": "AbandonedShip_Room_B1F"
+    },
+    {
+      "id": "LAYOUT_ABANDONED_SHIP_ROOMS2_1F",
+      "name": "AbandonedShip_Rooms2_1F"
+    },
+    {
+      "id": "LAYOUT_ABANDONED_SHIP_CAPTAINS_OFFICE",
+      "name": "AbandonedShip_CaptainsOffice"
+    },
+    {
+      "id": "LAYOUT_ABANDONED_SHIP_UNDERWATER2",
+      "name": "AbandonedShip_Underwater2"
+    },
+    {
+      "id": "LAYOUT_SECRET_BASE_RED_CAVE1",
+      "name": "SecretBase_RedCave1"
+    },
+    {
+      "id": "LAYOUT_SECRET_BASE_BROWN_CAVE1",
+      "name": "SecretBase_BrownCave1"
+    },
+    {
+      "id": "LAYOUT_SECRET_BASE_BLUE_CAVE1",
+      "name": "SecretBase_BlueCave1"
+    },
+    {
+      "id": "LAYOUT_SECRET_BASE_YELLOW_CAVE1",
+      "name": "SecretBase_YellowCave1"
+    },
+    {
+      "id": "LAYOUT_SECRET_BASE_TREE1",
+      "name": "SecretBase_Tree1"
+    },
+    {
+      "id": "LAYOUT_SECRET_BASE_SHRUB1",
+      "name": "SecretBase_Shrub1"
+    },
+    {
+      "id": "LAYOUT_SECRET_BASE_RED_CAVE2",
+      "name": "SecretBase_RedCave2"
+    },
+    {
+      "id": "LAYOUT_SECRET_BASE_BROWN_CAVE2",
+      "name": "SecretBase_BrownCave2"
+    },
+    {
+      "id": "LAYOUT_SECRET_BASE_BLUE_CAVE2",
+      "name": "SecretBase_BlueCave2"
+    },
+    {
+      "id": "LAYOUT_SECRET_BASE_YELLOW_CAVE2",
+      "name": "SecretBase_YellowCave2"
+    },
+    {
+      "id": "LAYOUT_SECRET_BASE_TREE2",
+      "name": "SecretBase_Tree2"
+    },
+    {
+      "id": "LAYOUT_SECRET_BASE_SHRUB2",
+      "name": "SecretBase_Shrub2"
+    },
+    {
+      "id": "LAYOUT_SECRET_BASE_RED_CAVE3",
+      "name": "SecretBase_RedCave3"
+    },
+    {
+      "id": "LAYOUT_SECRET_BASE_BROWN_CAVE3",
+      "name": "SecretBase_BrownCave3"
+    },
+    {
+      "id": "LAYOUT_SECRET_BASE_BLUE_CAVE3",
+      "name": "SecretBase_BlueCave3"
+    },
+    {
+      "id": "LAYOUT_SECRET_BASE_YELLOW_CAVE3",
+      "name": "SecretBase_YellowCave3"
+    },
+    {
+      "id": "LAYOUT_SECRET_BASE_TREE3",
+      "name": "SecretBase_Tree3"
+    },
+    {
+      "id": "LAYOUT_SECRET_BASE_SHRUB3",
+      "name": "SecretBase_Shrub3"
+    },
+    {
+      "id": "LAYOUT_SECRET_BASE_RED_CAVE4",
+      "name": "SecretBase_RedCave4"
+    },
+    {
+      "id": "LAYOUT_SECRET_BASE_BROWN_CAVE4",
+      "name": "SecretBase_BrownCave4"
+    },
+    {
+      "id": "LAYOUT_SECRET_BASE_BLUE_CAVE4",
+      "name": "SecretBase_BlueCave4"
+    },
+    {
+      "id": "LAYOUT_SECRET_BASE_YELLOW_CAVE4",
+      "name": "SecretBase_YellowCave4"
+    },
+    {
+      "id": "LAYOUT_SECRET_BASE_TREE4",
+      "name": "SecretBase_Tree4"
+    },
+    {
+      "id": "LAYOUT_SECRET_BASE_SHRUB4",
+      "name": "SecretBase_Shrub4"
+    },
+    {
+      "id": "LAYOUT_BATTLE_COLOSSEUM_2P",
+      "name": "BattleColosseum_2P"
+    },
+    {
+      "id": "LAYOUT_TRADE_CENTER",
+      "name": "TradeCenter"
+    },
+    {
+      "id": "LAYOUT_RECORD_CORNER",
+      "name": "RecordCorner"
+    },
+    {
+      "id": "LAYOUT_BATTLE_COLOSSEUM_4P",
+      "name": "BattleColosseum_4P"
+    },
+    {
+      "id": "LAYOUT_CONTEST_HALL",
+      "name": "ContestHall"
+    },
+    {
+      "id": "LAYOUT_UNUSED_CONTEST_HALL1",
+      "name": "UnusedContestHall1"
+    },
+    {
+      "id": "LAYOUT_UNUSED_CONTEST_HALL2",
+      "name": "UnusedContestHall2"
+    },
+    {
+      "id": "LAYOUT_UNUSED_CONTEST_HALL3",
+      "name": "UnusedContestHall3"
+    },
+    {
+      "id": "LAYOUT_UNUSED_CONTEST_HALL4",
+      "name": "UnusedContestHall4"
+    },
+    {
+      "id": "LAYOUT_UNUSED_CONTEST_HALL5",
+      "name": "UnusedContestHall5"
+    },
+    {
+      "id": "LAYOUT_UNUSED_CONTEST_HALL6",
+      "name": "UnusedContestHall6"
+    },
+    {
+      "id": "LAYOUT_CONTEST_HALL_BEAUTY",
+      "name": "ContestHallBeauty"
+    },
+    {
+      "id": "LAYOUT_CONTEST_HALL_TOUGH",
+      "name": "ContestHallTough"
+    },
+    {
+      "id": "LAYOUT_CONTEST_HALL_COOL",
+      "name": "ContestHallCool"
+    },
+    {
+      "id": "LAYOUT_CONTEST_HALL_SMART",
+      "name": "ContestHallSmart"
+    },
+    {
+      "id": "LAYOUT_CONTEST_HALL_CUTE",
+      "name": "ContestHallCute"
+    },
+    {
+      "id": "LAYOUT_INSIDE_OF_TRUCK",
+      "name": "InsideOfTruck"
+    },
+    {
+      "id": "LAYOUT_SAFARI_ZONE_NORTHWEST",
+      "name": "SafariZone_Northwest"
+    },
+    {
+      "id": "LAYOUT_SAFARI_ZONE_NORTH",
+      "name": "SafariZone_North"
+    },
+    {
+      "id": "LAYOUT_SAFARI_ZONE_SOUTHWEST",
+      "name": "SafariZone_Southwest"
+    },
+    {
+      "id": "LAYOUT_SAFARI_ZONE_SOUTH",
+      "name": "SafariZone_South"
+    },
+    {
+      "id": "LAYOUT_UNUSED_OUTDOOR_AREA",
+      "name": "UnusedOutdoorArea"
+    },
+    {
+      "id": "LAYOUT_ROUTE109_SEASHORE_HOUSE",
+      "name": "Route109_SeashoreHouse"
+    },
+    {
+      "id": "LAYOUT_ROUTE110_TRICK_HOUSE_ENTRANCE",
+      "name": "Route110_TrickHouseEntrance"
+    },
+    {
+      "id": "LAYOUT_ROUTE110_TRICK_HOUSE_END",
+      "name": "Route110_TrickHouseEnd"
+    },
+    {
+      "id": "LAYOUT_ROUTE110_TRICK_HOUSE_CORRIDOR",
+      "name": "Route110_TrickHouseCorridor"
+    },
+    {
+      "id": "LAYOUT_ROUTE110_TRICK_HOUSE_PUZZLE1",
+      "name": "Route110_TrickHousePuzzle1"
+    },
+    {
+      "id": "LAYOUT_ROUTE110_TRICK_HOUSE_PUZZLE2",
+      "name": "Route110_TrickHousePuzzle2"
+    },
+    {
+      "id": "LAYOUT_ROUTE110_TRICK_HOUSE_PUZZLE3",
+      "name": "Route110_TrickHousePuzzle3"
+    },
+    {
+      "id": "LAYOUT_ROUTE110_TRICK_HOUSE_PUZZLE4",
+      "name": "Route110_TrickHousePuzzle4"
+    },
+    {
+      "id": "LAYOUT_ROUTE110_TRICK_HOUSE_PUZZLE5",
+      "name": "Route110_TrickHousePuzzle5"
+    },
+    {
+      "id": "LAYOUT_ROUTE110_TRICK_HOUSE_PUZZLE6",
+      "name": "Route110_TrickHousePuzzle6"
+    },
+    {
+      "id": "LAYOUT_ROUTE110_TRICK_HOUSE_PUZZLE7",
+      "name": "Route110_TrickHousePuzzle7"
+    },
+    {
+      "id": "LAYOUT_ROUTE110_TRICK_HOUSE_PUZZLE8",
+      "name": "Route110_TrickHousePuzzle8"
+    },
+    {
+      "id": "LAYOUT_FORTREE_CITY_DECORATION_SHOP",
+      "name": "FortreeCity_DecorationShop"
+    },
+    {
+      "id": "LAYOUT_ROUTE110_SEASIDE_CYCLING_ROAD_ENTRANCE",
+      "name": "Route110_SeasideCyclingRoadEntrance"
+    },
+    {
+      "id": "LAYOUT_LILYCOVE_CITY_DEPARTMENT_STORE_1F",
+      "name": "LilycoveCity_DepartmentStore_1F"
+    },
+    {
+      "id": "LAYOUT_LILYCOVE_CITY_DEPARTMENT_STORE_2F",
+      "name": "LilycoveCity_DepartmentStore_2F"
+    },
+    {
+      "id": "LAYOUT_LILYCOVE_CITY_DEPARTMENT_STORE_3F",
+      "name": "LilycoveCity_DepartmentStore_3F"
+    },
+    {
+      "id": "LAYOUT_LILYCOVE_CITY_DEPARTMENT_STORE_4F",
+      "name": "LilycoveCity_DepartmentStore_4F"
+    },
+    {
+      "id": "LAYOUT_LILYCOVE_CITY_DEPARTMENT_STORE_5F",
+      "name": "LilycoveCity_DepartmentStore_5F"
+    },
+    {
+      "id": "LAYOUT_LILYCOVE_CITY_DEPARTMENT_STORE_ROOFTOP",
+      "name": "LilycoveCity_DepartmentStoreRooftop"
+    },
+    {
+      "id": "LAYOUT_ROUTE130",
+      "name": "Route130"
+    },
+    {
+      "id": "LAYOUT_BATTLE_FRONTIER_BATTLE_TOWER_LOBBY",
+      "name": "BattleFrontier_BattleTowerLobby"
+    },
+    {
+      "id": "LAYOUT_BATTLE_FRONTIER_OUTSIDE_WEST",
+      "name": "BattleFrontier_OutsideWest"
+    },
+    {
+      "id": "LAYOUT_BATTLE_ELEVATOR",
+      "name": "BattleElevator"
+    },
+    {
+      "id": "LAYOUT_BATTLE_FRONTIER_BATTLE_TOWER_CORRIDOR",
+      "name": "BattleFrontier_BattleTowerCorridor"
+    },
+    {
+      "id": "LAYOUT_BATTLE_FRONTIER_BATTLE_TOWER_BATTLE_ROOM",
+      "name": "BattleFrontier_BattleTowerBattleRoom"
+    },
+    {
+      "id": "LAYOUT_RUSTBORO_CITY_DEVON_CORP_3F",
+      "name": "RustboroCity_DevonCorp_3F"
+    },
+    {
+      "id": "LAYOUT_EVER_GRANDE_CITY_POKEMON_LEAGUE_1F",
+      "name": "EverGrandeCity_PokemonLeague_1F"
+    },
+    {
+      "id": "LAYOUT_ROUTE119_WEATHER_INSTITUTE_1F",
+      "name": "Route119_WeatherInstitute_1F"
+    },
+    {
+      "id": "LAYOUT_ROUTE119_WEATHER_INSTITUTE_2F",
+      "name": "Route119_WeatherInstitute_2F"
+    },
+    {
+      "id": "LAYOUT_LILYCOVE_CITY_DEPARTMENT_STORE_ELEVATOR",
+      "name": "LilycoveCity_DepartmentStoreElevator"
+    },
+    {
+      "id": "LAYOUT_UNDERWATER_ROUTE124",
+      "name": "Underwater_Route124"
+    },
+    {
+      "id": "LAYOUT_MOSSDEEP_CITY_SPACE_CENTER_1F",
+      "name": "MossdeepCity_SpaceCenter_1F"
+    },
+    {
+      "id": "LAYOUT_MOSSDEEP_CITY_SPACE_CENTER_2F",
+      "name": "MossdeepCity_SpaceCenter_2F"
+    },
+    {
+      "id": "LAYOUT_SS_TIDAL_CORRIDOR",
+      "name": "SSTidalCorridor"
+    },
+    {
+      "id": "LAYOUT_SS_TIDAL_LOWER_DECK",
+      "name": "SSTidalLowerDeck"
+    },
+    {
+      "id": "LAYOUT_SS_TIDAL_ROOMS",
+      "name": "SSTidalRooms"
+    },
+    {
+      "id": "LAYOUT_ISLAND_CAVE",
+      "name": "IslandCave"
+    },
+    {
+      "id": "LAYOUT_ANCIENT_TOMB",
+      "name": "AncientTomb"
+    },
+    {
+      "id": "LAYOUT_UNDERWATER_ROUTE134",
+      "name": "Underwater_Route134"
+    },
+    {
+      "id": "LAYOUT_UNDERWATER_SEALED_CHAMBER",
+      "name": "Underwater_SealedChamber"
+    },
+    {
+      "id": "LAYOUT_SEALED_CHAMBER_OUTER_ROOM",
+      "name": "SealedChamber_OuterRoom"
+    },
+    {
+      "id": "LAYOUT_VICTORY_ROAD_B1F",
+      "name": "VictoryRoad_B1F"
+    },
+    {
+      "id": "LAYOUT_VICTORY_ROAD_B2F",
+      "name": "VictoryRoad_B2F"
+    },
+    {
+      "id": "LAYOUT_ROUTE104_PROTOTYPE",
+      "name": "Route104_Prototype"
+    },
+    {
+      "id": "LAYOUT_GRANITE_CAVE_STEVENS_ROOM",
+      "name": "GraniteCave_StevensRoom"
+    },
+    {
+      "id": "LAYOUT_ABANDONED_SHIP_HIDDEN_FLOOR_CORRIDORS",
+      "name": "AbandonedShip_HiddenFloorCorridors"
+    },
+    {
+      "id": "LAYOUT_SOUTHERN_ISLAND_EXTERIOR",
+      "name": "SouthernIsland_Exterior"
+    },
+    {
+      "id": "LAYOUT_SOUTHERN_ISLAND_INTERIOR",
+      "name": "SouthernIsland_Interior"
+    },
+    {
+      "id": "LAYOUT_JAGGED_PASS",
+      "name": "JaggedPass"
+    },
+    {
+      "id": "LAYOUT_FIERY_PATH",
+      "name": "FieryPath"
+    },
+    {
+      "id": "LAYOUT_RUSTBORO_CITY_FLAT2_1F",
+      "name": "RustboroCity_Flat2_1F"
+    },
+    {
+      "id": "LAYOUT_RUSTBORO_CITY_FLAT2_2F",
+      "name": "RustboroCity_Flat2_2F"
+    },
+    {
+      "id": "LAYOUT_RUSTBORO_CITY_FLAT2_3F",
+      "name": "RustboroCity_Flat2_3F"
+    },
+    {
+      "id": "LAYOUT_SOOTOPOLIS_CITY_LOTAD_AND_SEEDOT_HOUSE",
+      "name": "SootopolisCity_LotadAndSeedotHouse"
+    },
+    {
+      "id": "LAYOUT_EVER_GRANDE_CITY_HALL_OF_FAME",
+      "name": "EverGrandeCity_HallOfFame"
+    },
+    {
+      "id": "LAYOUT_LILYCOVE_CITY_COVE_LILY_MOTEL_1F",
+      "name": "LilycoveCity_CoveLilyMotel_1F"
+    },
+    {
+      "id": "LAYOUT_LILYCOVE_CITY_COVE_LILY_MOTEL_2F",
+      "name": "LilycoveCity_CoveLilyMotel_2F"
+    },
+    {
+      "id": "LAYOUT_ROUTE124_DIVING_TREASURE_HUNTERS_HOUSE",
+      "name": "Route124_DivingTreasureHuntersHouse"
+    },
+    {
+      "id": "LAYOUT_MT_PYRE_EXTERIOR",
+      "name": "MtPyre_Exterior"
+    },
+    {
+      "id": "LAYOUT_MT_PYRE_SUMMIT",
+      "name": "MtPyre_Summit"
+    },
+    {
+      "id": "LAYOUT_SEALED_CHAMBER_INNER_ROOM",
+      "name": "SealedChamber_InnerRoom"
+    },
+    {
+      "id": "LAYOUT_MOSSDEEP_CITY_GAME_CORNER_1F",
+      "name": "MossdeepCity_GameCorner_1F"
+    },
+    {
+      "id": "LAYOUT_MOSSDEEP_CITY_GAME_CORNER_B1F",
+      "name": "MossdeepCity_GameCorner_B1F"
+    },
+    {
+      "id": "LAYOUT_SOOTOPOLIS_CITY_HOUSE1",
+      "name": "SootopolisCity_House1"
+    },
+    {
+      "id": "LAYOUT_SOOTOPOLIS_CITY_HOUSE2",
+      "name": "SootopolisCity_House2"
+    },
+    {
+      "id": "LAYOUT_SOOTOPOLIS_CITY_HOUSE3",
+      "name": "SootopolisCity_House3"
+    },
+    {
+      "id": "LAYOUT_ABANDONED_SHIP_HIDDEN_FLOOR_ROOMS",
+      "name": "AbandonedShip_HiddenFloorRooms"
+    },
+    {
+      "id": "LAYOUT_SCORCHED_SLAB",
+      "name": "ScorchedSlab"
+    },
+    {
+      "id": "LAYOUT_CAVE_OF_ORIGIN_UNUSED_B4F_LAVA",
+      "name": "CaveOfOrigin_Unused_B4F_Lava"
+    },
+    {
+      "id": "LAYOUT_RUSTBORO_CITY_FLAT1_1F",
+      "name": "RustboroCity_Flat1_1F"
+    },
+    {
+      "id": "LAYOUT_RUSTBORO_CITY_FLAT1_2F",
+      "name": "RustboroCity_Flat1_2F"
+    },
+    {
+      "id": "LAYOUT_EVER_GRANDE_CITY_HALL4",
+      "name": "EverGrandeCity_Hall4"
+    },
+    {
+      "id": "LAYOUT_AQUA_HIDEOUT_UNUSED_RUBY_MAP1",
+      "name": "AquaHideout_UnusedRubyMap1"
+    },
+    {
+      "id": "LAYOUT_AQUA_HIDEOUT_UNUSED_RUBY_MAP2",
+      "name": "AquaHideout_UnusedRubyMap2"
+    },
+    {
+      "id": "LAYOUT_AQUA_HIDEOUT_UNUSED_RUBY_MAP3",
+      "name": "AquaHideout_UnusedRubyMap3"
+    },
+    {
+      "id": "LAYOUT_ROUTE131_SKY_PILLAR",
+      "name": "Route131_SkyPillar"
+    },
+    {
+      "id": "LAYOUT_SKY_PILLAR_ENTRANCE",
+      "name": "SkyPillar_Entrance"
+    },
+    {
+      "id": "LAYOUT_SKY_PILLAR_OUTSIDE",
+      "name": "SkyPillar_Outside"
+    },
+    {
+      "id": "LAYOUT_SKY_PILLAR_1F",
+      "name": "SkyPillar_1F"
+    },
+    {
+      "id": "LAYOUT_SKY_PILLAR_2F",
+      "name": "SkyPillar_2F"
+    },
+    {
+      "id": "LAYOUT_SKY_PILLAR_3F",
+      "name": "SkyPillar_3F"
+    },
+    {
+      "id": "LAYOUT_SKY_PILLAR_4F",
+      "name": "SkyPillar_4F"
+    },
+    {
+      "id": "LAYOUT_SEAFLOOR_CAVERN_ROOM9_LAVA",
+      "name": "SeafloorCavern_Room9_Lava"
+    },
+    {
+      "id": "LAYOUT_MOSSDEEP_CITY_STEVENS_HOUSE",
+      "name": "MossdeepCity_StevensHouse"
+    },
+    {
+      "id": "LAYOUT_SHOAL_CAVE_LOW_TIDE_ICE_ROOM",
+      "name": "ShoalCave_LowTideIceRoom"
+    },
+    {
+      "id": "LAYOUT_SAFARI_ZONE_REST_HOUSE",
+      "name": "SafariZone_RestHouse"
+    },
+    {
+      "id": "LAYOUT_SKY_PILLAR_5F",
+      "name": "SkyPillar_5F"
+    },
+    {
+      "id": "LAYOUT_SKY_PILLAR_TOP",
+      "name": "SkyPillar_Top"
+    },
+    {
+      "id": "LAYOUT_BATTLE_FRONTIER_BATTLE_DOME_LOBBY",
+      "name": "BattleFrontier_BattleDomeLobby"
+    },
+    {
+      "id": "LAYOUT_BATTLE_FRONTIER_BATTLE_DOME_CORRIDOR",
+      "name": "BattleFrontier_BattleDomeCorridor"
+    },
+    {
+      "id": "LAYOUT_BATTLE_FRONTIER_BATTLE_DOME_PRE_BATTLE_ROOM",
+      "name": "BattleFrontier_BattleDomePreBattleRoom"
+    },
+    {
+      "id": "LAYOUT_BATTLE_FRONTIER_BATTLE_DOME_BATTLE_ROOM",
+      "name": "BattleFrontier_BattleDomeBattleRoom"
+    },
+    {
+      "id": "LAYOUT_MAGMA_HIDEOUT_1F",
+      "name": "MagmaHideout_1F"
+    },
+    {
+      "id": "LAYOUT_MAGMA_HIDEOUT_2F_1R",
+      "name": "MagmaHideout_2F_1R"
+    },
+    {
+      "id": "LAYOUT_MAGMA_HIDEOUT_2F_2R",
+      "name": "MagmaHideout_2F_2R"
+    },
+    {
+      "id": "LAYOUT_MAGMA_HIDEOUT_3F_1R",
+      "name": "MagmaHideout_3F_1R"
+    },
+    {
+      "id": "LAYOUT_MAGMA_HIDEOUT_3F_2R",
+      "name": "MagmaHideout_3F_2R"
+    },
+    {
+      "id": "LAYOUT_MAGMA_HIDEOUT_4F",
+      "name": "MagmaHideout_4F"
+    },
+    {
+      "id": "LAYOUT_BATTLE_FRONTIER_BATTLE_PALACE_LOBBY",
+      "name": "BattleFrontier_BattlePalaceLobby"
+    },
+    {
+      "id": "LAYOUT_BATTLE_FRONTIER_BATTLE_PALACE_CORRIDOR",
+      "name": "BattleFrontier_BattlePalaceCorridor"
+    },
+    {
+      "id": "LAYOUT_BATTLE_FRONTIER_BATTLE_PALACE_BATTLE_ROOM",
+      "name": "BattleFrontier_BattlePalaceBattleRoom"
+    },
+    {
+      "id": "LAYOUT_BATTLE_FRONTIER_OUTSIDE_EAST",
+      "name": "BattleFrontier_OutsideEast"
+    },
+    {
+      "id": "LAYOUT_BATTLE_FRONTIER_BATTLE_FACTORY_LOBBY",
+      "name": "BattleFrontier_BattleFactoryLobby"
+    },
+    {
+      "id": "LAYOUT_BATTLE_FRONTIER_BATTLE_FACTORY_PRE_BATTLE_ROOM",
+      "name": "BattleFrontier_BattleFactoryPreBattleRoom"
+    },
+    {
+      "id": "LAYOUT_BATTLE_FRONTIER_BATTLE_FACTORY_BATTLE_ROOM",
+      "name": "BattleFrontier_BattleFactoryBattleRoom"
+    },
+    {
+      "id": "LAYOUT_BATTLE_FRONTIER_BATTLE_PIKE_LOBBY",
+      "name": "BattleFrontier_BattlePikeLobby"
+    },
+    {
+      "id": "LAYOUT_BATTLE_FRONTIER_BATTLE_PIKE_CORRIDOR",
+      "name": "BattleFrontier_BattlePikeCorridor"
+    },
+    {
+      "id": "LAYOUT_BATTLE_FRONTIER_BATTLE_PIKE_THREE_PATH_ROOM",
+      "name": "BattleFrontier_BattlePikeThreePathRoom"
+    },
+    {
+      "id": "LAYOUT_BATTLE_FRONTIER_BATTLE_PIKE_ROOM_NORMAL",
+      "name": "BattleFrontier_BattlePikeRoomNormal"
+    },
+    {
+      "id": "LAYOUT_BATTLE_FRONTIER_BATTLE_PIKE_ROOM_FINAL",
+      "name": "BattleFrontier_BattlePikeRoomFinal"
+    },
+    {
+      "id": "LAYOUT_BATTLE_FRONTIER_BATTLE_ARENA_LOBBY",
+      "name": "BattleFrontier_BattleArenaLobby"
+    },
+    {
+      "id": "LAYOUT_BATTLE_FRONTIER_BATTLE_ARENA_CORRIDOR",
+      "name": "BattleFrontier_BattleArenaCorridor"
+    },
+    {
+      "id": "LAYOUT_BATTLE_FRONTIER_BATTLE_ARENA_BATTLE_ROOM",
+      "name": "BattleFrontier_BattleArenaBattleRoom"
+    },
+    {
+      "id": "LAYOUT_SOOTOPOLIS_CITY_LEGENDS_BATTLE",
+      "name": "SootopolisCity_LegendsBattle"
+    },
+    {
+      "id": "LAYOUT_BATTLE_FRONTIER_BATTLE_PIKE_ROOM_WILD_MONS",
+      "name": "BattleFrontier_BattlePikeRoomWildMons"
+    },
+    {
+      "id": "LAYOUT_BATTLE_FRONTIER_BATTLE_PIKE_ROOM_UNUSED",
+      "name": "BattleFrontier_BattlePikeRoomUnused"
+    },
+    {
+      "id": "LAYOUT_BATTLE_FRONTIER_BATTLE_PYRAMID_LOBBY",
+      "name": "BattleFrontier_BattlePyramidLobby"
+    },
+    {
+      "id": "LAYOUT_BATTLE_FRONTIER_BATTLE_PYRAMID_FLOOR",
+      "name": "BattleFrontier_BattlePyramidFloor"
+    },
+    {
+      "id": "LAYOUT_BATTLE_PYRAMID_SQUARE01",
+      "name": "BattlePyramidSquare01"
+    },
+    {
+      "id": "LAYOUT_BATTLE_PYRAMID_SQUARE02",
+      "name": "BattlePyramidSquare02"
+    },
+    {
+      "id": "LAYOUT_BATTLE_PYRAMID_SQUARE03",
+      "name": "BattlePyramidSquare03"
+    },
+    {
+      "id": "LAYOUT_BATTLE_PYRAMID_SQUARE04",
+      "name": "BattlePyramidSquare04"
+    },
+    {
+      "id": "LAYOUT_BATTLE_PYRAMID_SQUARE05",
+      "name": "BattlePyramidSquare05"
+    },
+    {
+      "id": "LAYOUT_BATTLE_PYRAMID_SQUARE06",
+      "name": "BattlePyramidSquare06"
+    },
+    {
+      "id": "LAYOUT_BATTLE_PYRAMID_SQUARE07",
+      "name": "BattlePyramidSquare07"
+    },
+    {
+      "id": "LAYOUT_BATTLE_PYRAMID_SQUARE08",
+      "name": "BattlePyramidSquare08"
+    },
+    {
+      "id": "LAYOUT_BATTLE_PYRAMID_SQUARE09",
+      "name": "BattlePyramidSquare09"
+    },
+    {
+      "id": "LAYOUT_BATTLE_PYRAMID_SQUARE10",
+      "name": "BattlePyramidSquare10"
+    },
+    {
+      "id": "LAYOUT_BATTLE_PYRAMID_SQUARE11",
+      "name": "BattlePyramidSquare11"
+    },
+    {
+      "id": "LAYOUT_BATTLE_PYRAMID_SQUARE12",
+      "name": "BattlePyramidSquare12"
+    },
+    {
+      "id": "LAYOUT_BATTLE_PYRAMID_SQUARE13",
+      "name": "BattlePyramidSquare13"
+    },
+    {
+      "id": "LAYOUT_BATTLE_PYRAMID_SQUARE14",
+      "name": "BattlePyramidSquare14"
+    },
+    {
+      "id": "LAYOUT_BATTLE_PYRAMID_SQUARE15",
+      "name": "BattlePyramidSquare15"
+    },
+    {
+      "id": "LAYOUT_BATTLE_PYRAMID_SQUARE16",
+      "name": "BattlePyramidSquare16"
+    },
+    {
+      "id": "LAYOUT_BATTLE_FRONTIER_BATTLE_PYRAMID_TOP",
+      "name": "BattleFrontier_BattlePyramidTop"
+    },
+    {
+      "id": "LAYOUT_MAGMA_HIDEOUT_3F_3R",
+      "name": "MagmaHideout_3F_3R"
+    },
+    {
+      "id": "LAYOUT_MAGMA_HIDEOUT_2F_3R",
+      "name": "MagmaHideout_2F_3R"
+    },
+    {
+      "id": "LAYOUT_MIRAGE_TOWER_1F",
+      "name": "MirageTower_1F"
+    },
+    {
+      "id": "LAYOUT_MIRAGE_TOWER_2F",
+      "name": "MirageTower_2F"
+    },
+    {
+      "id": "LAYOUT_MIRAGE_TOWER_3F",
+      "name": "MirageTower_3F"
+    },
+    {
+      "id": "LAYOUT_BATTLE_TENT_LOBBY",
+      "name": "BattleTentLobby"
+    },
+    {
+      "id": "LAYOUT_BATTLE_TENT_CORRIDOR",
+      "name": "BattleTentCorridor"
+    },
+    {
+      "id": "LAYOUT_BATTLE_TENT_BATTLE_ROOM",
+      "name": "BattleTentBattleRoom"
+    },
+    {
+      "id": "LAYOUT_VERDANTURF_TOWN_BATTLE_TENT_BATTLE_ROOM",
+      "name": "VerdanturfTown_BattleTentBattleRoom"
+    },
+    {
+      "id": "LAYOUT_MIRAGE_TOWER_4F",
+      "name": "MirageTower_4F"
+    },
+    {
+      "id": "LAYOUT_DESERT_UNDERPASS",
+      "name": "DesertUnderpass"
+    },
+    {
+      "id": "LAYOUT_BATTLE_FRONTIER_BATTLE_TOWER_MULTI_PARTNER_ROOM",
+      "name": "BattleFrontier_BattleTowerMultiPartnerRoom"
+    },
+    {
+      "id": "LAYOUT_BATTLE_FRONTIER_BATTLE_TOWER_MULTI_CORRIDOR",
+      "name": "BattleFrontier_BattleTowerMultiCorridor"
+    },
+    {
+      "id": "LAYOUT_ROUTE111_NO_MIRAGE_TOWER",
+      "name": "Route111_NoMirageTower"
+    },
+    {
+      "id": "LAYOUT_UNION_ROOM",
+      "name": "UnionRoom"
+    },
+    {
+      "id": "LAYOUT_SAFARI_ZONE_NORTHEAST",
+      "name": "SafariZone_Northeast"
+    },
+    {
+      "id": "LAYOUT_SAFARI_ZONE_SOUTHEAST",
+      "name": "SafariZone_Southeast"
+    },
+    {
+      "id": "LAYOUT_BATTLE_FRONTIER_RANKING_HALL",
+      "name": "BattleFrontier_RankingHall"
+    },
+    {
+      "id": "LAYOUT_BATTLE_FRONTIER_LOUNGE1",
+      "name": "BattleFrontier_Lounge1"
+    },
+    {
+      "id": "LAYOUT_BATTLE_FRONTIER_EXCHANGE_SERVICE_CORNER",
+      "name": "BattleFrontier_ExchangeServiceCorner"
+    },
+    {
+      "id": "LAYOUT_BATTLE_FRONTIER_RECEPTION_GATE",
+      "name": "BattleFrontier_ReceptionGate"
+    },
+    {
+      "id": "LAYOUT_ARTISAN_CAVE_B1F",
+      "name": "ArtisanCave_B1F"
+    },
+    {
+      "id": "LAYOUT_ARTISAN_CAVE_1F",
+      "name": "ArtisanCave_1F"
+    },
+    {
+      "id": "LAYOUT_FARAWAY_ISLAND_ENTRANCE",
+      "name": "FarawayIsland_Entrance"
+    },
+    {
+      "id": "LAYOUT_FARAWAY_ISLAND_INTERIOR",
+      "name": "FarawayIsland_Interior"
+    },
+    {
+      "id": "LAYOUT_BIRTH_ISLAND_EXTERIOR",
+      "name": "BirthIsland_Exterior"
+    },
+    {
+      "id": "LAYOUT_ISLAND_HARBOR",
+      "name": "IslandHarbor"
+    },
+    {
+      "id": "LAYOUT_UNDERWATER_MARINE_CAVE",
+      "name": "Underwater_MarineCave"
+    },
+    {
+      "id": "LAYOUT_MARINE_CAVE_ENTRANCE",
+      "name": "MarineCave_Entrance"
+    },
+    {
+      "id": "LAYOUT_TERRA_CAVE_ENTRANCE",
+      "name": "TerraCave_Entrance"
+    },
+    {
+      "id": "LAYOUT_TERRA_CAVE_END",
+      "name": "TerraCave_End"
+    },
+    {
+      "id": "LAYOUT_UNDERWATER_ROUTE105",
+      "name": "Underwater_Route105"
+    },
+    {
+      "id": "LAYOUT_UNDERWATER_ROUTE125",
+      "name": "Underwater_Route125"
+    },
+    {
+      "id": "LAYOUT_UNDERWATER_ROUTE129",
+      "name": "Underwater_Route129"
+    },
+    {
+      "id": "LAYOUT_MARINE_CAVE_END",
+      "name": "MarineCave_End"
+    },
+    {
+      "id": "LAYOUT_TRAINER_HILL_ENTRANCE",
+      "name": "TrainerHill_Entrance"
+    },
+    {
+      "id": "LAYOUT_TRAINER_HILL_1F",
+      "name": "TrainerHill_1F"
+    },
+    {
+      "id": "LAYOUT_TRAINER_HILL_2F",
+      "name": "TrainerHill_2F"
+    },
+    {
+      "id": "LAYOUT_TRAINER_HILL_3F",
+      "name": "TrainerHill_3F"
+    },
+    {
+      "id": "LAYOUT_TRAINER_HILL_4F",
+      "name": "TrainerHill_4F"
+    },
+    {
+      "id": "LAYOUT_TRAINER_HILL_ROOF",
+      "name": "TrainerHill_Roof"
+    },
+    {
+      "id": "LAYOUT_ALTERING_CAVE",
+      "name": "AlteringCave"
+    },
+    {
+      "id": "LAYOUT_NAVEL_ROCK_EXTERIOR",
+      "name": "NavelRock_Exterior"
+    },
+    {
+      "id": "LAYOUT_NAVEL_ROCK_ENTRANCE",
+      "name": "NavelRock_Entrance"
+    },
+    {
+      "id": "LAYOUT_NAVEL_ROCK_TOP",
+      "name": "NavelRock_Top"
+    },
+    {
+      "id": "LAYOUT_NAVEL_ROCK_BOTTOM",
+      "name": "NavelRock_Bottom"
+    },
+    {
+      "id": "LAYOUT_NAVEL_ROCK_LADDER_ROOM1",
+      "name": "NavelRock_LadderRoom1"
+    },
+    {
+      "id": "LAYOUT_NAVEL_ROCK_LADDER_ROOM2",
+      "name": "NavelRock_LadderRoom2"
+    },
+    {
+      "id": "LAYOUT_NAVEL_ROCK_B1F",
+      "name": "NavelRock_B1F"
+    },
+    {
+      "id": "LAYOUT_NAVEL_ROCK_FORK",
+      "name": "NavelRock_Fork"
+    },
+    {
+      "id": "LAYOUT_BATTLE_FRONTIER_LOUNGE2",
+      "name": "BattleFrontier_Lounge2"
+    },
+    {
+      "id": "LAYOUT_BATTLE_FRONTIER_SCOTTS_HOUSE",
+      "name": "BattleFrontier_ScottsHouse"
+    },
+    {
+      "id": "LAYOUT_METEOR_FALLS_STEVENS_CAVE",
+      "name": "MeteorFalls_StevensCave"
+    },
+    {
+      "id": "LAYOUT_LITTLEROOT_TOWN_PROFESSOR_BIRCHS_LAB_WITH_TABLE",
+      "name": "LittlerootTown_ProfessorBirchsLabWithTable"
+    },
+    {
+      "id": "LAYOUT_SKY_PILLAR_1F_CLEAN",
+      "name": "SkyPillar_1F_Clean"
+    },
+    {
+      "id": "LAYOUT_SKY_PILLAR_2F_CLEAN",
+      "name": "SkyPillar_2F_Clean"
+    },
+    {
+      "id": "LAYOUT_SKY_PILLAR_3F_CLEAN",
+      "name": "SkyPillar_3F_Clean"
+    },
+    {
+      "id": "LAYOUT_SKY_PILLAR_4F_CLEAN",
+      "name": "SkyPillar_4F_Clean"
+    },
+    {
+      "id": "LAYOUT_SKY_PILLAR_5F_CLEAN",
+      "name": "SkyPillar_5F_Clean"
+    },
+    {
+      "id": "LAYOUT_SKY_PILLAR_TOP_CLEAN",
+      "name": "SkyPillar_Top_Clean"
+    },
+    {
+      "id": "LAYOUT_SOOTOPOLIS_CITY_MYSTERY_EVENTS_HOUSE_1F",
+      "name": "SootopolisCity_MysteryEventsHouse_1F"
+    },
+    {
+      "id": "LAYOUT_SOOTOPOLIS_CITY_MYSTERY_EVENTS_HOUSE_B1F",
+      "name": "SootopolisCity_MysteryEventsHouse_B1F"
+    },
+    {
+      "id": "LAYOUT_SOOTOPOLIS_CITY_MYSTERY_EVENTS_HOUSE_1F_STAIRS_UNBLOCKED",
+      "name": "SootopolisCity_MysteryEventsHouse_1F_StairsUnblocked"
+    }
+  ]
+}

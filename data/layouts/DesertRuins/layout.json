@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_DESERT_RUINS",
-  "name": "DesertRuins_Layout",
+  "name": "DesertRuins",
   "primary_tileset": "gTileset_General",
   "secondary_tileset": "gTileset_Cave",
   "width": 17,

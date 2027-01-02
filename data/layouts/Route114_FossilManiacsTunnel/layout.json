@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_ROUTE114_FOSSIL_MANIACS_TUNNEL",
-  "name": "Route114_FossilManiacsTunnel_Layout",
+  "name": "Route114_FossilManiacsTunnel",
   "primary_tileset": "gTileset_General",
   "secondary_tileset": "gTileset_Fallarbor",
   "width": 13,

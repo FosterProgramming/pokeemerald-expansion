@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_TERRA_CAVE_ENTRANCE",
-  "name": "TerraCave_Entrance_Layout",
+  "name": "TerraCave_Entrance",
   "primary_tileset": "gTileset_General",
   "secondary_tileset": "gTileset_Cave",
   "width": 20,

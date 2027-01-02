@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_ROUTE114_FOSSIL_MANIACS_HOUSE",
-  "name": "Route114_FossilManiacsHouse_Layout",
+  "name": "Route114_FossilManiacsHouse",
   "primary_tileset": "gTileset_Building",
   "secondary_tileset": "gTileset_GenericBuilding",
   "width": 10,

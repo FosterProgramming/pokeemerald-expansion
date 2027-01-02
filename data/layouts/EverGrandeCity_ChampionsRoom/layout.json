@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_EVER_GRANDE_CITY_CHAMPIONS_ROOM",
-  "name": "EverGrandeCity_ChampionsRoom_Layout",
+  "name": "EverGrandeCity_ChampionsRoom",
   "primary_tileset": "gTileset_Building",
   "secondary_tileset": "gTileset_EliteFour",
   "width": 13,

@@ -1,0 +1,26 @@
+#ifndef GUARD_{{ id }}
+#define GUARD_{{ id }}
+
+{{ doNotModifyHeader }}
+
+#include "global.h"
+#include "tilesets.h"
+
+static const u16 s{{ name }}_Border[] = INCBIN_U16("data/layouts/{{ name }}/border.bin");
+static const u16 s{{ name }}_BlockData[] = INCBIN_U16("data/layouts/{{ name }}/map.bin");
+
+const struct MapLayout {{ name }}_Layout =
+{
+    .width = {{ width }},
+    .height = {{ height }},
+    .border = s{{ name }}_Border,
+    .map = s{{ name }}_BlockData,
+    .primaryTileset = &{{ primary_tileset }},
+{% if secondary_tileset == "0" %}
+    .secondaryTileset = NULL,
+{% else %}
+    .secondaryTileset = &{{ secondary_tileset }},
+{% endif %}
+};
+
+#endif // GUARD_{{ id }}

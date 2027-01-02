@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_UNDERWATER_SEALED_CHAMBER",
-  "name": "Underwater_SealedChamber_Layout",
+  "name": "Underwater_SealedChamber",
   "primary_tileset": "gTileset_General",
   "secondary_tileset": "gTileset_Underwater",
   "width": 22,

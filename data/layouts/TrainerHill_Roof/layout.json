@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_TRAINER_HILL_ROOF",
-  "name": "TrainerHill_Roof_Layout",
+  "name": "TrainerHill_Roof",
   "primary_tileset": "gTileset_Building",
   "secondary_tileset": "gTileset_TrainerHill",
   "width": 25,

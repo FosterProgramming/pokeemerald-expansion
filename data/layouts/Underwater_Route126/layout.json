@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_UNDERWATER_ROUTE126",
-  "name": "Underwater_Route126_Layout",
+  "name": "Underwater_Route126",
   "primary_tileset": "gTileset_General",
   "secondary_tileset": "gTileset_Underwater",
   "width": 80,

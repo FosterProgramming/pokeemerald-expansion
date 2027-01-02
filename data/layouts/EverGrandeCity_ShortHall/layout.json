@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_EVER_GRANDE_CITY_SHORT_HALL",
-  "name": "EverGrandeCity_ShortHall_Layout",
+  "name": "EverGrandeCity_ShortHall",
   "primary_tileset": "gTileset_Building",
   "secondary_tileset": "gTileset_EliteFour",
   "width": 11,

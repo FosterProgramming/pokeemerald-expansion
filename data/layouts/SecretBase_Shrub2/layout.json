@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_SECRET_BASE_SHRUB2",
-  "name": "SecretBase_Shrub2_Layout",
+  "name": "SecretBase_Shrub2",
   "primary_tileset": "gTileset_SecretBase",
   "secondary_tileset": "gTileset_SecretBaseShrub",
   "width": 15,

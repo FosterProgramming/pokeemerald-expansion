@@ -24,53 +24,6 @@ void createBinFile(std::map<std::string, uint16_t> masks, nlohmann::ordered_json
     }
 }
 
-void createLayoutInc(nlohmann::ordered_json layout, std::filesystem::path folder_path)
-{
-    std::string string_path = folder_path / "layout.inc";
-    std::ofstream layout_inc(string_path);
-
-    
-    layout_inc  << "@\n"
-                << "@ DO NOT MODIFY THIS FILE! It is auto-generated from " << string_path << "\n"
-                << "@\n\n";
-
-    std::string layout_name = "";
-    int i = 0;
-    for (auto it = folder_path.begin(); it != folder_path.end(); ++it)
-    {
-        std::string tmp = it->string();
-        if (i >= 2)
-            layout_name = layout_name + tmp + "_";
-        i++;
-    }
-    layout_name += "Layout";
-    std::string border_label = layout_name + "_Border";
-    std::string blockdata_label = layout_name + "_Blockdata";
-    layout_inc << border_label << "::\n"
-               << "\t.incbin " << folder_path / "border.bin" << "\n\n"
-               << blockdata_label << "::\n"
-               << "\t.incbin " << folder_path / "map.bin" << "\n\n"
-               << "\t.align 2\n"
-               << layout_name << "::\n"
-               << "\t.4byte " << layout["width"].dump() << "\n"
-               << "\t.4byte " << layout["height"].dump()  << "\n"
-               << "\t.4byte " << border_label << "\n"
-               << "\t.4byte " << blockdata_label << "\n"
-               << "\t.4byte " << layout["primary_tileset"].get<std::string>() << "\n"
-               << "\t.4byte " << layout["secondary_tileset"].get<std::string>() << "\n"
-               ;
-
-    /*
-    if (layout["border_width"] != None and layout["border_height"]) //frlg
-    {
-        layout_inc << "\t.byte " << layout["border_width"].dump() << "\n"
-                   << "\t.byte " << layout["border_height"].dump() << "\n"
-                   << "\t.2byte 0\n";
-    }
-    */
-    layout_inc << "\n";
-}
-
 int main(int argc, char *argv[])
 {
     if (argc < 2) {
@@ -92,13 +45,18 @@ int main(int argc, char *argv[])
     }
 
     for(auto file_name: file_names) {
-        std::filesystem::path layout_path = file_name.string_value();
+        std::filesystem::path layout_path = file_name;
         std::filesystem::path layout_folder = layout_path.parent_path();
         std::ifstream json_stream(layout_path);
         nlohmann::ordered_json layout_json = nlohmann::json::parse(json_stream);
 
+        std::string layout_json_name = layout_json["name"].get<std::string>();
+        if (layout_json_name != layout_folder.filename())
+        {
+            FATAL_ERROR("layout name field does not match folder: %s %s\n", layout_json_name.c_str(), layout_folder.filename().c_str());
+        }
+
         createBinFile(masks, layout_json["map"], layout_folder / "map.bin");
         createBinFile(masks, layout_json["border"], layout_folder / "border.bin");
-        createLayoutInc(layout_json, layout_folder);
     }
 }

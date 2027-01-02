@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_ROUTE101",
-  "name": "Route101_Layout",
+  "name": "Route101",
   "primary_tileset": "gTileset_General",
   "secondary_tileset": "gTileset_Petalburg",
   "width": 20,

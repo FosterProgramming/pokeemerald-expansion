@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_ISLAND_CAVE",
-  "name": "IslandCave_Layout",
+  "name": "IslandCave",
   "primary_tileset": "gTileset_General",
   "secondary_tileset": "gTileset_Cave",
   "width": 17,

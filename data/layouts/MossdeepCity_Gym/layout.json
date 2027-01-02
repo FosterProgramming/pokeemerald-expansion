@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_MOSSDEEP_CITY_GYM",
-  "name": "MossdeepCity_Gym_Layout",
+  "name": "MossdeepCity_Gym",
   "primary_tileset": "gTileset_Building",
   "secondary_tileset": "gTileset_MossdeepGym",
   "width": 26,

@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_AQUA_HIDEOUT_B1F",
-  "name": "AquaHideout_B1F_Layout",
+  "name": "AquaHideout_B1F",
   "primary_tileset": "gTileset_General",
   "secondary_tileset": "gTileset_Facility",
   "width": 51,

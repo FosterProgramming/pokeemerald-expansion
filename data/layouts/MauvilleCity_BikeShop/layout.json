@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_MAUVILLE_CITY_BIKE_SHOP",
-  "name": "MauvilleCity_BikeShop_Layout",
+  "name": "MauvilleCity_BikeShop",
   "primary_tileset": "gTileset_General",
   "secondary_tileset": "gTileset_BikeShop",
   "width": 12,

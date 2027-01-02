@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_ROUTE110_TRICK_HOUSE_ENTRANCE",
-  "name": "Route110_TrickHouseEntrance_Layout",
+  "name": "Route110_TrickHouseEntrance",
   "primary_tileset": "gTileset_Building",
   "secondary_tileset": "gTileset_GenericBuilding",
   "width": 12,

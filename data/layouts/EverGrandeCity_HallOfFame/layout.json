@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_EVER_GRANDE_CITY_HALL_OF_FAME",
-  "name": "EverGrandeCity_HallOfFame_Layout",
+  "name": "EverGrandeCity_HallOfFame",
   "primary_tileset": "gTileset_Building",
   "secondary_tileset": "gTileset_CableClub",
   "width": 15,

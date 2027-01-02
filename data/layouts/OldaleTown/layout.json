@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_OLDALE_TOWN",
-  "name": "OldaleTown_Layout",
+  "name": "OldaleTown",
   "primary_tileset": "gTileset_General",
   "secondary_tileset": "gTileset_Petalburg",
   "width": 20,

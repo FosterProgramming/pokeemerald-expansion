@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_DEWFORD_TOWN",
-  "name": "DewfordTown_Layout",
+  "name": "DewfordTown",
   "primary_tileset": "gTileset_General",
   "secondary_tileset": "gTileset_Dewford",
   "width": 20,

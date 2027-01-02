@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_TRADE_CENTER",
-  "name": "TradeCenter_Layout",
+  "name": "TradeCenter",
   "primary_tileset": "gTileset_Building",
   "secondary_tileset": "gTileset_CableClub",
   "width": 12,

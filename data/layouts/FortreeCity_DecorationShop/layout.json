@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_FORTREE_CITY_DECORATION_SHOP",
-  "name": "FortreeCity_DecorationShop_Layout",
+  "name": "FortreeCity_DecorationShop",
   "primary_tileset": "gTileset_Building",
   "secondary_tileset": "gTileset_GenericBuilding",
   "width": 8,

@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_UNDERWATER_SEAFLOOR_CAVERN",
-  "name": "Underwater_SeafloorCavern_Layout",
+  "name": "Underwater_SeafloorCavern",
   "primary_tileset": "gTileset_General",
   "secondary_tileset": "gTileset_Underwater",
   "width": 14,

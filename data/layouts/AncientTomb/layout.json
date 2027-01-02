@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_ANCIENT_TOMB",
-  "name": "AncientTomb_Layout",
+  "name": "AncientTomb",
   "primary_tileset": "gTileset_General",
   "secondary_tileset": "gTileset_Cave",
   "width": 17,

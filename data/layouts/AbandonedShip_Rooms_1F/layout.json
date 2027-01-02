@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_ABANDONED_SHIP_ROOMS_1F",
-  "name": "AbandonedShip_Rooms_1F_Layout",
+  "name": "AbandonedShip_Rooms_1F",
   "primary_tileset": "gTileset_General",
   "secondary_tileset": "gTileset_InsideShip",
   "width": 18,

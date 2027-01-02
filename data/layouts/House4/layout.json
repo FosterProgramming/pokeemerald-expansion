@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_HOUSE4",
-  "name": "House4_Layout",
+  "name": "House4",
   "primary_tileset": "gTileset_Building",
   "secondary_tileset": "gTileset_GenericBuilding",
   "width": 10,

@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_BATTLE_FRONTIER_BATTLE_ARENA_CORRIDOR",
-  "name": "BattleFrontier_BattleArenaCorridor_Layout",
+  "name": "BattleFrontier_BattleArenaCorridor",
   "primary_tileset": "gTileset_Building",
   "secondary_tileset": "gTileset_BattleArena",
   "width": 18,

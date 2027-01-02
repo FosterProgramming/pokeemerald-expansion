@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_CAVE_OF_ORIGIN_UNUSED_B4F_LAVA",
-  "name": "CaveOfOrigin_Unused_B4F_Lava_Layout",
+  "name": "CaveOfOrigin_Unused_B4F_Lava",
   "primary_tileset": "gTileset_General",
   "secondary_tileset": "gTileset_Cave",
   "width": 19,

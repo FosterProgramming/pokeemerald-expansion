@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_ROUTE109_SEASHORE_HOUSE",
-  "name": "Route109_SeashoreHouse_Layout",
+  "name": "Route109_SeashoreHouse",
   "primary_tileset": "gTileset_Building",
   "secondary_tileset": "gTileset_SeashoreHouse",
   "width": 15,

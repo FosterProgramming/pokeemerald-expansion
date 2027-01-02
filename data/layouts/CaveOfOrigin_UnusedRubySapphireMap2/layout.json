@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_CAVE_OF_ORIGIN_UNUSED_RUBY_SAPPHIRE_MAP2",
-  "name": "CaveOfOrigin_UnusedRubySapphireMap2_Layout",
+  "name": "CaveOfOrigin_UnusedRubySapphireMap2",
   "primary_tileset": "gTileset_General",
   "secondary_tileset": "gTileset_Cave",
   "width": 21,

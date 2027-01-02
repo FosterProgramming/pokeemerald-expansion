@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_FORTREE_CITY",
-  "name": "FortreeCity_Layout",
+  "name": "FortreeCity",
   "primary_tileset": "gTileset_General",
   "secondary_tileset": "gTileset_Fortree",
   "width": 40,

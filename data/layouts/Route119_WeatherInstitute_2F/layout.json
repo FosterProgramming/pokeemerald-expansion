@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_ROUTE119_WEATHER_INSTITUTE_2F",
-  "name": "Route119_WeatherInstitute_2F_Layout",
+  "name": "Route119_WeatherInstitute_2F",
   "primary_tileset": "gTileset_Building",
   "secondary_tileset": "gTileset_Lab",
   "width": 20,

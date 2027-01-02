@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_SAFARI_ZONE_REST_HOUSE",
-  "name": "SafariZone_RestHouse_Layout",
+  "name": "SafariZone_RestHouse",
   "primary_tileset": "gTileset_Building",
   "secondary_tileset": "gTileset_GenericBuilding",
   "width": 10,

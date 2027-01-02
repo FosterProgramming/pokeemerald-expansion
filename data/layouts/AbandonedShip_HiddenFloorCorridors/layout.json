@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_ABANDONED_SHIP_HIDDEN_FLOOR_CORRIDORS",
-  "name": "AbandonedShip_HiddenFloorCorridors_Layout",
+  "name": "AbandonedShip_HiddenFloorCorridors",
   "primary_tileset": "gTileset_General",
   "secondary_tileset": "gTileset_InsideShip",
   "width": 13,

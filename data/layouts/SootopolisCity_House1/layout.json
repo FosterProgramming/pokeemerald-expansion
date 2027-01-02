@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_SOOTOPOLIS_CITY_HOUSE1",
-  "name": "SootopolisCity_House1_Layout",
+  "name": "SootopolisCity_House1",
   "primary_tileset": "gTileset_Building",
   "secondary_tileset": "gTileset_GenericBuilding",
   "width": 8,

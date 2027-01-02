@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_SOOTOPOLIS_CITY_GYM_B1F",
-  "name": "SootopolisCity_Gym_B1F_Layout",
+  "name": "SootopolisCity_Gym_B1F",
   "primary_tileset": "gTileset_Building",
   "secondary_tileset": "gTileset_SootopolisGym",
   "width": 17,

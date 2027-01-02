@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_LILYCOVE_CITY_DEPARTMENT_STORE_ROOFTOP",
-  "name": "LilycoveCity_DepartmentStoreRooftop_Layout",
+  "name": "LilycoveCity_DepartmentStoreRooftop",
   "primary_tileset": "gTileset_Building",
   "secondary_tileset": "gTileset_Shop",
   "width": 18,

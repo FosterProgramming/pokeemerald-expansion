@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_ROUTE124_DIVING_TREASURE_HUNTERS_HOUSE",
-  "name": "Route124_DivingTreasureHuntersHouse_Layout",
+  "name": "Route124_DivingTreasureHuntersHouse",
   "primary_tileset": "gTileset_Building",
   "secondary_tileset": "gTileset_GenericBuilding",
   "width": 10,

@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_BATTLE_TENT_CORRIDOR",
-  "name": "BattleTentCorridor_Layout",
+  "name": "BattleTentCorridor",
   "primary_tileset": "gTileset_Building",
   "secondary_tileset": "gTileset_BattleTent",
   "width": 5,

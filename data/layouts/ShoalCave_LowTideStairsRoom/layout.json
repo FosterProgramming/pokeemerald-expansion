@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_SHOAL_CAVE_LOW_TIDE_STAIRS_ROOM",
-  "name": "ShoalCave_LowTideStairsRoom_Layout",
+  "name": "ShoalCave_LowTideStairsRoom",
   "primary_tileset": "gTileset_General",
   "secondary_tileset": "gTileset_Cave",
   "width": 21,

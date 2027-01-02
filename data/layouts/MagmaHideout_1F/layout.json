@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_MAGMA_HIDEOUT_1F",
-  "name": "MagmaHideout_1F_Layout",
+  "name": "MagmaHideout_1F",
   "primary_tileset": "gTileset_General",
   "secondary_tileset": "gTileset_Lavaridge",
   "width": 37,

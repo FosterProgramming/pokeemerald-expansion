@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_BATTLE_FRONTIER_BATTLE_PYRAMID_LOBBY",
-  "name": "BattleFrontier_BattlePyramidLobby_Layout",
+  "name": "BattleFrontier_BattlePyramidLobby",
   "primary_tileset": "gTileset_Building",
   "secondary_tileset": "gTileset_BattlePyramid",
   "width": 15,

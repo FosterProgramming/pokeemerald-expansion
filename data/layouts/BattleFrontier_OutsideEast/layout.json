@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_BATTLE_FRONTIER_OUTSIDE_EAST",
-  "name": "BattleFrontier_OutsideEast_Layout",
+  "name": "BattleFrontier_OutsideEast",
   "primary_tileset": "gTileset_General",
   "secondary_tileset": "gTileset_BattleFrontierOutsideEast",
   "width": 72,

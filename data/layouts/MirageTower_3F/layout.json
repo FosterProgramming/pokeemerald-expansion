@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_MIRAGE_TOWER_3F",
-  "name": "MirageTower_3F_Layout",
+  "name": "MirageTower_3F",
   "primary_tileset": "gTileset_General",
   "secondary_tileset": "gTileset_MirageTower",
   "width": 21,

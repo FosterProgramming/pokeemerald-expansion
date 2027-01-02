@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_BATTLE_TENT_LOBBY",
-  "name": "BattleTentLobby_Layout",
+  "name": "BattleTentLobby",
   "primary_tileset": "gTileset_Building",
   "secondary_tileset": "gTileset_BattleTent",
   "width": 13,

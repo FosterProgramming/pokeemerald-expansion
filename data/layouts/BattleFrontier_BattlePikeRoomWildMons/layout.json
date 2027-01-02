@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_BATTLE_FRONTIER_BATTLE_PIKE_ROOM_WILD_MONS",
-  "name": "BattleFrontier_BattlePikeRoomWildMons_Layout",
+  "name": "BattleFrontier_BattlePikeRoomWildMons",
   "primary_tileset": "gTileset_Building",
   "secondary_tileset": "gTileset_BattlePike",
   "width": 9,

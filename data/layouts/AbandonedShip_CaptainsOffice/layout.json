@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_ABANDONED_SHIP_CAPTAINS_OFFICE",
-  "name": "AbandonedShip_CaptainsOffice_Layout",
+  "name": "AbandonedShip_CaptainsOffice",
   "primary_tileset": "gTileset_General",
   "secondary_tileset": "gTileset_Facility",
   "width": 9,

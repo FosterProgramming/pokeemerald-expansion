@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_SECRET_BASE_TREE2",
-  "name": "SecretBase_Tree2_Layout",
+  "name": "SecretBase_Tree2",
   "primary_tileset": "gTileset_SecretBase",
   "secondary_tileset": "gTileset_SecretBaseTree",
   "width": 7,

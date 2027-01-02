@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_BATTLE_FRONTIER_BATTLE_PIKE_THREE_PATH_ROOM",
-  "name": "BattleFrontier_BattlePikeThreePathRoom_Layout",
+  "name": "BattleFrontier_BattlePikeThreePathRoom",
   "primary_tileset": "gTileset_Building",
   "secondary_tileset": "gTileset_BattlePike",
   "width": 13,

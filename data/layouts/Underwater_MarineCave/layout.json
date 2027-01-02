@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_UNDERWATER_MARINE_CAVE",
-  "name": "Underwater_MarineCave_Layout",
+  "name": "Underwater_MarineCave",
   "primary_tileset": "gTileset_General",
   "secondary_tileset": "gTileset_Underwater",
   "width": 20,

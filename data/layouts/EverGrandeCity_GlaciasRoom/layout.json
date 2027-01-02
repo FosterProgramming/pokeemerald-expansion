@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_EVER_GRANDE_CITY_GLACIAS_ROOM",
-  "name": "EverGrandeCity_GlaciasRoom_Layout",
+  "name": "EverGrandeCity_GlaciasRoom",
   "primary_tileset": "gTileset_Building",
   "secondary_tileset": "gTileset_EliteFour",
   "width": 13,

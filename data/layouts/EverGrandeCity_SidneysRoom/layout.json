@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_EVER_GRANDE_CITY_SIDNEYS_ROOM",
-  "name": "EverGrandeCity_SidneysRoom_Layout",
+  "name": "EverGrandeCity_SidneysRoom",
   "primary_tileset": "gTileset_Building",
   "secondary_tileset": "gTileset_EliteFour",
   "width": 13,

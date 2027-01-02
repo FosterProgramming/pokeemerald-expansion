@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_SS_TIDAL_ROOMS",
-  "name": "SSTidalRooms_Layout",
+  "name": "SSTidalRooms",
   "primary_tileset": "gTileset_General",
   "secondary_tileset": "gTileset_InsideShip",
   "width": 36,

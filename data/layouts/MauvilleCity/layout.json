@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_MAUVILLE_CITY",
-  "name": "MauvilleCity_Layout",
+  "name": "MauvilleCity",
   "primary_tileset": "gTileset_General",
   "secondary_tileset": "gTileset_Mauville",
   "width": 40,

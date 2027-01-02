@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_RUSTBORO_CITY_POKEMON_SCHOOL",
-  "name": "RustboroCity_PokemonSchool_Layout",
+  "name": "RustboroCity_PokemonSchool",
   "primary_tileset": "gTileset_Building",
   "secondary_tileset": "gTileset_PokemonSchool",
   "width": 12,

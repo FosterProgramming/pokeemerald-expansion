@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_PACIFIDLOG_TOWN_HOUSE1",
-  "name": "PacifidlogTown_House1_Layout",
+  "name": "PacifidlogTown_House1",
   "primary_tileset": "gTileset_Building",
   "secondary_tileset": "gTileset_GenericBuilding",
   "width": 10,

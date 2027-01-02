@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_SOOTOPOLIS_CITY_LEGENDS_BATTLE",
-  "name": "SootopolisCity_LegendsBattle_Layout",
+  "name": "SootopolisCity_LegendsBattle",
   "primary_tileset": "gTileset_General",
   "secondary_tileset": "gTileset_Sootopolis",
   "width": 60,

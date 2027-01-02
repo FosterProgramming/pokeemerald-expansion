@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_SECRET_BASE_YELLOW_CAVE4",
-  "name": "SecretBase_YellowCave4_Layout",
+  "name": "SecretBase_YellowCave4",
   "primary_tileset": "gTileset_SecretBase",
   "secondary_tileset": "gTileset_SecretBaseYellowCave",
   "width": 13,

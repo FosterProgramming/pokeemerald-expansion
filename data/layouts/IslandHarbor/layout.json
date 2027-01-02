@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_ISLAND_HARBOR",
-  "name": "IslandHarbor_Layout",
+  "name": "IslandHarbor",
   "primary_tileset": "gTileset_General",
   "secondary_tileset": "gTileset_IslandHarbor",
   "width": 17,

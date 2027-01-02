@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_PETALBURG_WOODS",
-  "name": "PetalburgWoods_Layout",
+  "name": "PetalburgWoods",
   "primary_tileset": "gTileset_General",
   "secondary_tileset": "gTileset_Rustboro",
   "width": 48,

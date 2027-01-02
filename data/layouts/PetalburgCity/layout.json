@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_PETALBURG_CITY",
-  "name": "PetalburgCity_Layout",
+  "name": "PetalburgCity",
   "primary_tileset": "gTileset_General",
   "secondary_tileset": "gTileset_Petalburg",
   "width": 30,

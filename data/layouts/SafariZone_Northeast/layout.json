@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_SAFARI_ZONE_NORTHEAST",
-  "name": "SafariZone_Northeast_Layout",
+  "name": "SafariZone_Northeast",
   "primary_tileset": "gTileset_General",
   "secondary_tileset": "gTileset_Lilycove",
   "width": 40,

@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_BATTLE_FRONTIER_RANKING_HALL",
-  "name": "BattleFrontier_RankingHall_Layout",
+  "name": "BattleFrontier_RankingHall",
   "primary_tileset": "gTileset_Building",
   "secondary_tileset": "gTileset_BattleFrontierRankingHall",
   "width": 53,

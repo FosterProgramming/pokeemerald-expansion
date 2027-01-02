@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_LAVARIDGE_TOWN_POKEMON_CENTER_1F",
-  "name": "LavaridgeTown_PokemonCenter_1F_Layout",
+  "name": "LavaridgeTown_PokemonCenter_1F",
   "primary_tileset": "gTileset_Building",
   "secondary_tileset": "gTileset_PokemonCenter",
   "width": 14,

@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_ROUTE110_SEASIDE_CYCLING_ROAD_ENTRANCE",
-  "name": "Route110_SeasideCyclingRoadEntrance_Layout",
+  "name": "Route110_SeasideCyclingRoadEntrance",
   "primary_tileset": "gTileset_Building",
   "secondary_tileset": "gTileset_Shop",
   "width": 15,

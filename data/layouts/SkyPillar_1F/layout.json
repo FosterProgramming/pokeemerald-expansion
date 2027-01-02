@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_SKY_PILLAR_1F",
-  "name": "SkyPillar_1F_Layout",
+  "name": "SkyPillar_1F",
   "primary_tileset": "gTileset_General",
   "secondary_tileset": "gTileset_Pacifidlog",
   "width": 14,

@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_MART",
-  "name": "Mart_Layout",
+  "name": "Mart",
   "primary_tileset": "gTileset_Building",
   "secondary_tileset": "gTileset_Shop",
   "width": 11,

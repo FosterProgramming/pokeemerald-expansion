@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_RECORD_CORNER",
-  "name": "RecordCorner_Layout",
+  "name": "RecordCorner",
   "primary_tileset": "gTileset_Building",
   "secondary_tileset": "gTileset_CableClub",
   "width": 20,

@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_VERDANTURF_TOWN_BATTLE_TENT_BATTLE_ROOM",
-  "name": "VerdanturfTown_BattleTentBattleRoom_Layout",
+  "name": "VerdanturfTown_BattleTentBattleRoom",
   "primary_tileset": "gTileset_General",
   "secondary_tileset": "gTileset_BattleTent",
   "width": 13,

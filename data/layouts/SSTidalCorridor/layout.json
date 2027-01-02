@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_SS_TIDAL_CORRIDOR",
-  "name": "SSTidalCorridor_Layout",
+  "name": "SSTidalCorridor",
   "primary_tileset": "gTileset_General",
   "secondary_tileset": "gTileset_InsideShip",
   "width": 18,

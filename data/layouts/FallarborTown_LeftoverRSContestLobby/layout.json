@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_FALLARBOR_TOWN_LEFTOVER_RSCONTEST_LOBBY",
-  "name": "FallarborTown_LeftoverRSContestLobby_Layout",
+  "name": "FallarborTown_LeftoverRSContestLobby",
   "primary_tileset": "gTileset_Building",
   "secondary_tileset": "gTileset_Contest",
   "width": 15,

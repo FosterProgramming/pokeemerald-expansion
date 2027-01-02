@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_BATTLE_FRONTIER_BATTLE_PIKE_LOBBY",
-  "name": "BattleFrontier_BattlePikeLobby_Layout",
+  "name": "BattleFrontier_BattlePikeLobby",
   "primary_tileset": "gTileset_Building",
   "secondary_tileset": "gTileset_BattlePike",
   "width": 11,

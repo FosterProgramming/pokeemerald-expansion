@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_UNION_ROOM",
-  "name": "UnionRoom_Layout",
+  "name": "UnionRoom",
   "primary_tileset": "gTileset_Building",
   "secondary_tileset": "gTileset_UnionRoom",
   "width": 15,

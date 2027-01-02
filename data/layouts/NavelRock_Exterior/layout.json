@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_NAVEL_ROCK_EXTERIOR",
-  "name": "NavelRock_Exterior_Layout",
+  "name": "NavelRock_Exterior",
   "primary_tileset": "gTileset_General",
   "secondary_tileset": "gTileset_Dewford",
   "width": 21,

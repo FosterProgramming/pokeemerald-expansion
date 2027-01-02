@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_DEWFORD_TOWN_HALL",
-  "name": "DewfordTown_Hall_Layout",
+  "name": "DewfordTown_Hall",
   "primary_tileset": "gTileset_Building",
   "secondary_tileset": "gTileset_GenericBuilding",
   "width": 17,

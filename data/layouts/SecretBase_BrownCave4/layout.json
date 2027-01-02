@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_SECRET_BASE_BROWN_CAVE4",
-  "name": "SecretBase_BrownCave4_Layout",
+  "name": "SecretBase_BrownCave4",
   "primary_tileset": "gTileset_SecretBase",
   "secondary_tileset": "gTileset_SecretBaseBrownCave",
   "width": 14,

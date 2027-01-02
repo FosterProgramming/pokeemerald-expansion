@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_FARAWAY_ISLAND_INTERIOR",
-  "name": "FarawayIsland_Interior_Layout",
+  "name": "FarawayIsland_Interior",
   "primary_tileset": "gTileset_General",
   "secondary_tileset": "gTileset_Fortree",
   "width": 29,

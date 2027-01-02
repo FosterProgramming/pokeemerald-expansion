@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_MOSSDEEP_CITY_SPACE_CENTER_1F",
-  "name": "MossdeepCity_SpaceCenter_1F_Layout",
+  "name": "MossdeepCity_SpaceCenter_1F",
   "primary_tileset": "gTileset_General",
   "secondary_tileset": "gTileset_Facility",
   "width": 16,

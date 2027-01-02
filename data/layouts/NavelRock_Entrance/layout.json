@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_NAVEL_ROCK_ENTRANCE",
-  "name": "NavelRock_Entrance_Layout",
+  "name": "NavelRock_Entrance",
   "primary_tileset": "gTileset_General",
   "secondary_tileset": "gTileset_NavelRock",
   "width": 21,

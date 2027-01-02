@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_BATTLE_PYRAMID_SQUARE13",
-  "name": "BattlePyramidSquare13_Layout",
+  "name": "BattlePyramidSquare13",
   "primary_tileset": "gTileset_Building",
   "secondary_tileset": "gTileset_BattlePyramid",
   "width": 8,

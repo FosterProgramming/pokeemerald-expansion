@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_BATTLE_FRONTIER_BATTLE_TOWER_MULTI_CORRIDOR",
-  "name": "BattleFrontier_BattleTowerMultiCorridor_Layout",
+  "name": "BattleFrontier_BattleTowerMultiCorridor",
   "primary_tileset": "gTileset_Building",
   "secondary_tileset": "gTileset_BattleFrontier",
   "width": 17,

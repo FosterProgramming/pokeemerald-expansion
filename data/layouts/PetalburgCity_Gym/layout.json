@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_PETALBURG_CITY_GYM",
-  "name": "PetalburgCity_Gym_Layout",
+  "name": "PetalburgCity_Gym",
   "primary_tileset": "gTileset_Building",
   "secondary_tileset": "gTileset_PetalburgGym",
   "width": 9,

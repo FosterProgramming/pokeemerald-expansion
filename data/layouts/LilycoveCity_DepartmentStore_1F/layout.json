@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_LILYCOVE_CITY_DEPARTMENT_STORE_1F",
-  "name": "LilycoveCity_DepartmentStore_1F_Layout",
+  "name": "LilycoveCity_DepartmentStore_1F",
   "primary_tileset": "gTileset_Building",
   "secondary_tileset": "gTileset_Shop",
   "width": 18,

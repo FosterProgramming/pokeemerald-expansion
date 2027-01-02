@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_ROUTE110_TRICK_HOUSE_PUZZLE5",
-  "name": "Route110_TrickHousePuzzle5_Layout",
+  "name": "Route110_TrickHousePuzzle5",
   "primary_tileset": "gTileset_Building",
   "secondary_tileset": "gTileset_TrickHousePuzzle",
   "width": 15,

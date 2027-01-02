@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_SEAFLOOR_CAVERN_ROOM7",
-  "name": "SeafloorCavern_Room7_Layout",
+  "name": "SeafloorCavern_Room7",
   "primary_tileset": "gTileset_General",
   "secondary_tileset": "gTileset_Pacifidlog",
   "width": 23,

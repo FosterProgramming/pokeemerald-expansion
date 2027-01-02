@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_VICTORY_ROAD_B2F",
-  "name": "VictoryRoad_B2F_Layout",
+  "name": "VictoryRoad_B2F",
   "primary_tileset": "gTileset_General",
   "secondary_tileset": "gTileset_Cave",
   "width": 46,

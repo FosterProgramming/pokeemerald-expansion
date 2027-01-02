@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_BATTLE_FRONTIER_BATTLE_PALACE_CORRIDOR",
-  "name": "BattleFrontier_BattlePalaceCorridor_Layout",
+  "name": "BattleFrontier_BattlePalaceCorridor",
   "primary_tileset": "gTileset_General",
   "secondary_tileset": "gTileset_BattlePalace",
   "width": 17,

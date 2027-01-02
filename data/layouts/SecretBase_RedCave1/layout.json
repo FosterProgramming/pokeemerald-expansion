@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_SECRET_BASE_RED_CAVE1",
-  "name": "SecretBase_RedCave1_Layout",
+  "name": "SecretBase_RedCave1",
   "primary_tileset": "gTileset_SecretBase",
   "secondary_tileset": "gTileset_SecretBaseRedCave",
   "width": 11,

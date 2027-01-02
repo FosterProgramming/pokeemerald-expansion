@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_SECRET_BASE_BLUE_CAVE3",
-  "name": "SecretBase_BlueCave3_Layout",
+  "name": "SecretBase_BlueCave3",
   "primary_tileset": "gTileset_SecretBase",
   "secondary_tileset": "gTileset_SecretBaseBlueCave",
   "width": 10,

@@ -11,8 +11,6 @@
 
 	.section .rodata
 
-	.include "data/layouts/layouts.inc"
-	.include "data/layouts/layouts_table.inc"
 	.include "data/maps/headers.inc"
 	.include "data/maps/groups.inc"
 	.include "data/maps/connections.inc"

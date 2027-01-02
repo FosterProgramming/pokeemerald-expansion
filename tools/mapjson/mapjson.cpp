@@ -592,82 +592,6 @@ void process_groups(string groups_filepath, string output_asm, string output_c) 
     write_text_file(output_c + sep + "map_groups.h", map_header_text);
 }
 
-string generate_layout_headers_text(Json layouts_data) {
-    ostringstream text;
-
-    text << get_generated_warning("data/layouts/layouts.json", true);
-
-     for (auto &layout : layouts_data.array_items()) {
-        text << ".include \"" << layout.string_value() << "/layout.inc\"\n";
-    }
-
-    return text.str();
-}
-
-string generate_layouts_table_text(Json layouts_data) {
-    ostringstream text;
-
-    text << get_generated_warning("data/layouts/layouts.json", true);
-
-    text << "\t.align 2\n"
-         << "gMapLayouts::\n";
-
-    for (auto &layout : layouts_data.array_items()) {
-        std::filesystem::path layout_path = layout.string_value();
-        string layout_name = "";
-        int i = 0;
-        for (auto it = layout_path.begin(); it != layout_path.end(); ++it)
-        {
-            string tmp = it->string();
-            if (i >= 2)
-                layout_name = layout_name + tmp + "_";
-            i++;
-        }
-        layout_name += "Layout";
-        text << "\t.4byte " << layout_name << "\n";
-    }
-
-    return text.str();
-}
-
-string generate_layouts_constants_text(Json layouts_data) {
-    string guard_name = "CONSTANTS_LAYOUTS";
-    string err;
-    ostringstream text;
-    text << get_include_guard_start(guard_name) << get_generated_warning("data/layouts/layouts.json", false);
-
-    int i = 1;
-    for (auto &layout : layouts_data.array_items()) {
-        std::filesystem::path layout_path = layout.string_value();
-        Json layout_data = Json::parse(read_text_file(layout_path / "layout.json"), err);
-        text << "#define " << json_to_string(layout_data, "id") << " " << i << "\n";
-        i++;
-    }
-
-    text << get_include_guard_end(guard_name);
-
-    return text.str();
-}
-
-void process_layouts(string layouts_filepath, string output_asm, string output_c) {
-    output_asm = strip_trailing_separator(output_asm).append(sep);
-    output_c = strip_trailing_separator(output_c).append(sep);
-
-    string err;
-    Json layouts_data = Json::parse(read_text_file(layouts_filepath), err);
-
-    if (layouts_data == Json())
-        FATAL_ERROR("%s\n", err.c_str());
-
-    string layout_headers_text = generate_layout_headers_text(layouts_data);
-    string layouts_table_text = generate_layouts_table_text(layouts_data);
-    //string layouts_constants_text = generate_layouts_constants_text(layouts_data);
-
-    write_text_file(output_asm + "layouts.inc", layout_headers_text);
-    write_text_file(output_asm + "layouts_table.inc", layouts_table_text);
-    //write_text_file(output_c + "layouts.h", layouts_constants_text);
-}
-
 int main(int argc, char *argv[]) {
     if (argc < 3)
         FATAL_ERROR("USAGE: mapjson <mode> <game-version> [options]\n");
@@ -700,17 +624,6 @@ int main(int argc, char *argv[]) {
         string output_c(argv[5]);
 
         process_groups(filepath, output_asm, output_c);
-    }
-    else if (mode == "layouts") {
-        if (argc != 6)
-            FATAL_ERROR("USAGE: mapjson layouts <game-version> <layouts_file> <output_asm_dir> <output_c_dir>\n");
-
-        infer_separator(argv[3]);
-        string filepath(argv[3]);
-        string output_asm(argv[4]);
-        string output_c(argv[5]);
-
-        process_layouts(filepath, output_asm, output_c);
     }
     else if (mode == "event_constants") {
         if (argc < 5)

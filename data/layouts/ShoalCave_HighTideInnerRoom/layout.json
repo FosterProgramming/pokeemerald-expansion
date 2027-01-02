@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_SHOAL_CAVE_HIGH_TIDE_INNER_ROOM",
-  "name": "ShoalCave_HighTideInnerRoom_Layout",
+  "name": "ShoalCave_HighTideInnerRoom",
   "primary_tileset": "gTileset_General",
   "secondary_tileset": "gTileset_Cave",
   "width": 46,

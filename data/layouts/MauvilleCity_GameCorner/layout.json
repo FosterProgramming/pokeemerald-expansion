@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_MAUVILLE_CITY_GAME_CORNER",
-  "name": "MauvilleCity_GameCorner_Layout",
+  "name": "MauvilleCity_GameCorner",
   "primary_tileset": "gTileset_Building",
   "secondary_tileset": "gTileset_MauvilleGameCorner",
   "width": 22,

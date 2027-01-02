@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_BATTLE_COLOSSEUM_2P",
-  "name": "BattleColosseum_2P_Layout",
+  "name": "BattleColosseum_2P",
   "primary_tileset": "gTileset_Building",
   "secondary_tileset": "gTileset_CableClub",
   "width": 14,

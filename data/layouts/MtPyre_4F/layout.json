@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_MT_PYRE_4F",
-  "name": "MtPyre_4F_Layout",
+  "name": "MtPyre_4F",
   "primary_tileset": "gTileset_General",
   "secondary_tileset": "gTileset_Facility",
   "width": 13,

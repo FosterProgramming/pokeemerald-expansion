@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_ROUTE128",
-  "name": "Route128_Layout",
+  "name": "Route128",
   "primary_tileset": "gTileset_General",
   "secondary_tileset": "gTileset_Mossdeep",
   "width": 120,

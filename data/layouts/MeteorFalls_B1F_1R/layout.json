@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_METEOR_FALLS_B1F_1R",
-  "name": "MeteorFalls_B1F_1R_Layout",
+  "name": "MeteorFalls_B1F_1R",
   "primary_tileset": "gTileset_General",
   "secondary_tileset": "gTileset_MeteorFalls",
   "width": 29,

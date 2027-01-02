@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_NEW_MAUVILLE_ENTRANCE",
-  "name": "NewMauville_Entrance_Layout",
+  "name": "NewMauville_Entrance",
   "primary_tileset": "gTileset_General",
   "secondary_tileset": "gTileset_Facility",
   "width": 9,

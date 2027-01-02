@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_LILYCOVE_CITY_DEPARTMENT_STORE_ELEVATOR",
-  "name": "LilycoveCity_DepartmentStoreElevator_Layout",
+  "name": "LilycoveCity_DepartmentStoreElevator",
   "primary_tileset": "gTileset_Building",
   "secondary_tileset": "gTileset_BattleFrontier",
   "width": 5,

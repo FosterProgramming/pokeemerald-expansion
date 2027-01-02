@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_RUSTURF_TUNNEL",
-  "name": "RusturfTunnel_Layout",
+  "name": "RusturfTunnel",
   "primary_tileset": "gTileset_General",
   "secondary_tileset": "gTileset_RusturfTunnel",
   "width": 36,

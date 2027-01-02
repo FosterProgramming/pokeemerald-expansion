@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_NAVEL_ROCK_B1F",
-  "name": "NavelRock_B1F_Layout",
+  "name": "NavelRock_B1F",
   "primary_tileset": "gTileset_General",
   "secondary_tileset": "gTileset_NavelRock",
   "width": 23,

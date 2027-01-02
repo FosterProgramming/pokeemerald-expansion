@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_SOOTOPOLIS_CITY_MYSTERY_EVENTS_HOUSE_1F_STAIRS_UNBLOCKED",
-  "name": "SootopolisCity_MysteryEventsHouse_1F_StairsUnblocked_Layout",
+  "name": "SootopolisCity_MysteryEventsHouse_1F_StairsUnblocked",
   "primary_tileset": "gTileset_Building",
   "secondary_tileset": "gTileset_MysteryEventsHouse",
   "width": 11,

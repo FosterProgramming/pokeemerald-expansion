@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_ALTERING_CAVE",
-  "name": "AlteringCave_Layout",
+  "name": "AlteringCave",
   "primary_tileset": "gTileset_General",
   "secondary_tileset": "gTileset_Cave",
   "width": 32,

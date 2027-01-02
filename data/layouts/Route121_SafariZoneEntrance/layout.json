@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_ROUTE121_SAFARI_ZONE_ENTRANCE",
-  "name": "Route121_SafariZoneEntrance_Layout",
+  "name": "Route121_SafariZoneEntrance",
   "primary_tileset": "gTileset_Building",
   "secondary_tileset": "gTileset_Shop",
   "width": 18,

@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_SLATEPORT_CITY_POKEMON_FAN_CLUB",
-  "name": "SlateportCity_PokemonFanClub_Layout",
+  "name": "SlateportCity_PokemonFanClub",
   "primary_tileset": "gTileset_Building",
   "secondary_tileset": "gTileset_PokemonFanClub",
   "width": 14,

@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_BATTLE_FRONTIER_BATTLE_TOWER_LOBBY",
-  "name": "BattleFrontier_BattleTowerLobby_Layout",
+  "name": "BattleFrontier_BattleTowerLobby",
   "primary_tileset": "gTileset_Building",
   "secondary_tileset": "gTileset_BattleFrontier",
   "width": 25,

@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_RUSTBORO_CITY_DEVON_CORP_1F",
-  "name": "RustboroCity_DevonCorp_1F_Layout",
+  "name": "RustboroCity_DevonCorp_1F",
   "primary_tileset": "gTileset_Building",
   "secondary_tileset": "gTileset_Facility",
   "width": 19,

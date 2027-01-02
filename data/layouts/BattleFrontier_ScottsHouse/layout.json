@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_BATTLE_FRONTIER_SCOTTS_HOUSE",
-  "name": "BattleFrontier_ScottsHouse_Layout",
+  "name": "BattleFrontier_ScottsHouse",
   "primary_tileset": "gTileset_Building",
   "secondary_tileset": "gTileset_BattleFrontier",
   "width": 6,

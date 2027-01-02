@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_MT_CHIMNEY",
-  "name": "MtChimney_Layout",
+  "name": "MtChimney",
   "primary_tileset": "gTileset_General",
   "secondary_tileset": "gTileset_Lavaridge",
   "width": 40,

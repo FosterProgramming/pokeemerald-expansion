@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_ROUTE104_PRETTY_PETAL_FLOWER_SHOP",
-  "name": "Route104_PrettyPetalFlowerShop_Layout",
+  "name": "Route104_PrettyPetalFlowerShop",
   "primary_tileset": "gTileset_Building",
   "secondary_tileset": "gTileset_PrettyPetalFlowerShop",
   "width": 15,

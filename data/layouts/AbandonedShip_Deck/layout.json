@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_ABANDONED_SHIP_DECK",
-  "name": "AbandonedShip_Deck_Layout",
+  "name": "AbandonedShip_Deck",
   "primary_tileset": "gTileset_General",
   "secondary_tileset": "gTileset_Facility",
   "width": 23,

@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_TERRA_CAVE_END",
-  "name": "TerraCave_End_Layout",
+  "name": "TerraCave_End",
   "primary_tileset": "gTileset_General",
   "secondary_tileset": "gTileset_Cave",
   "width": 27,

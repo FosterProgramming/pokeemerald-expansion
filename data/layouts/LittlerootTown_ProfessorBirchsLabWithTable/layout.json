@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_LITTLEROOT_TOWN_PROFESSOR_BIRCHS_LAB_WITH_TABLE",
-  "name": "LittlerootTown_ProfessorBirchsLabWithTable_Layout",
+  "name": "LittlerootTown_ProfessorBirchsLabWithTable",
   "primary_tileset": "gTileset_Building",
   "secondary_tileset": "gTileset_Lab",
   "width": 13,

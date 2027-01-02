@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_LILYCOVE_CITY_CONTEST_LOBBY",
-  "name": "LilycoveCity_ContestLobby_Layout",
+  "name": "LilycoveCity_ContestLobby",
   "primary_tileset": "gTileset_Building",
   "secondary_tileset": "gTileset_Contest",
   "width": 31,

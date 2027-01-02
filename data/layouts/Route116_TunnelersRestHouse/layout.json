@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_ROUTE116_TUNNELERS_REST_HOUSE",
-  "name": "Route116_TunnelersRestHouse_Layout",
+  "name": "Route116_TunnelersRestHouse",
   "primary_tileset": "gTileset_Building",
   "secondary_tileset": "gTileset_GenericBuilding",
   "width": 10,

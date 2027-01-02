@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_LILYCOVE_CITY_COVE_LILY_MOTEL_2F",
-  "name": "LilycoveCity_CoveLilyMotel_2F_Layout",
+  "name": "LilycoveCity_CoveLilyMotel_2F",
   "primary_tileset": "gTileset_Building",
   "secondary_tileset": "gTileset_GenericBuilding",
   "width": 12,

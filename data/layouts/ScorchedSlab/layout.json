@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_SCORCHED_SLAB",
-  "name": "ScorchedSlab_Layout",
+  "name": "ScorchedSlab",
   "primary_tileset": "gTileset_General",
   "secondary_tileset": "gTileset_Cave",
   "width": 15,

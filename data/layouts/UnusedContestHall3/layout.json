@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_UNUSED_CONTEST_HALL3",
-  "name": "UnusedContestHall3_Layout",
+  "name": "UnusedContestHall3",
   "primary_tileset": "gTileset_Building",
   "secondary_tileset": "gTileset_Contest",
   "width": 1,

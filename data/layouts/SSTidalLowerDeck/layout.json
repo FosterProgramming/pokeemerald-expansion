@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_SS_TIDAL_LOWER_DECK",
-  "name": "SSTidalLowerDeck_Layout",
+  "name": "SSTidalLowerDeck",
   "primary_tileset": "gTileset_General",
   "secondary_tileset": "gTileset_InsideShip",
   "width": 17,

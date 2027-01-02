@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_SKY_PILLAR_OUTSIDE",
-  "name": "SkyPillar_Outside_Layout",
+  "name": "SkyPillar_Outside",
   "primary_tileset": "gTileset_General",
   "secondary_tileset": "gTileset_Pacifidlog",
   "width": 28,

@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_SKY_PILLAR_ENTRANCE",
-  "name": "SkyPillar_Entrance_Layout",
+  "name": "SkyPillar_Entrance",
   "primary_tileset": "gTileset_General",
   "secondary_tileset": "gTileset_Cave",
   "width": 18,

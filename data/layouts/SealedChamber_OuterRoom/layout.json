@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_SEALED_CHAMBER_OUTER_ROOM",
-  "name": "SealedChamber_OuterRoom_Layout",
+  "name": "SealedChamber_OuterRoom",
   "primary_tileset": "gTileset_General",
   "secondary_tileset": "gTileset_Cave",
   "width": 21,

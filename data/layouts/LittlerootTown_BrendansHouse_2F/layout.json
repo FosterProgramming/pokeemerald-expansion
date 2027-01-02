@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_LITTLEROOT_TOWN_BRENDANS_HOUSE_2F",
-  "name": "LittlerootTown_BrendansHouse_2F_Layout",
+  "name": "LittlerootTown_BrendansHouse_2F",
   "primary_tileset": "gTileset_Building",
   "secondary_tileset": "gTileset_BrendansMaysHouse",
   "width": 9,

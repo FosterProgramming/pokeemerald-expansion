@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_GRANITE_CAVE_STEVENS_ROOM",
-  "name": "GraniteCave_StevensRoom_Layout",
+  "name": "GraniteCave_StevensRoom",
   "primary_tileset": "gTileset_General",
   "secondary_tileset": "gTileset_Cave",
   "width": 15,

@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_SLATEPORT_CITY_OCEANIC_MUSEUM_1F",
-  "name": "SlateportCity_OceanicMuseum_1F_Layout",
+  "name": "SlateportCity_OceanicMuseum_1F",
   "primary_tileset": "gTileset_Building",
   "secondary_tileset": "gTileset_OceanicMuseum",
   "width": 20,

@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_BATTLE_FRONTIER_BATTLE_PIKE_CORRIDOR",
-  "name": "BattleFrontier_BattlePikeCorridor_Layout",
+  "name": "BattleFrontier_BattlePikeCorridor",
   "primary_tileset": "gTileset_Building",
   "secondary_tileset": "gTileset_BattlePike",
   "width": 14,

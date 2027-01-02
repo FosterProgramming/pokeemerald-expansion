@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_VERDANTURF_TOWN_WANDAS_HOUSE",
-  "name": "VerdanturfTown_WandasHouse_Layout",
+  "name": "VerdanturfTown_WandasHouse",
   "primary_tileset": "gTileset_Building",
   "secondary_tileset": "gTileset_GenericBuilding",
   "width": 17,

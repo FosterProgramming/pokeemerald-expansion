@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_NEW_MAUVILLE_INSIDE",
-  "name": "NewMauville_Inside_Layout",
+  "name": "NewMauville_Inside",
   "primary_tileset": "gTileset_General",
   "secondary_tileset": "gTileset_BikeShop",
   "width": 41,

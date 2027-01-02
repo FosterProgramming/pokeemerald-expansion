@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_UNDERWATER_SOOTOPOLIS_CITY",
-  "name": "Underwater_SootopolisCity_Layout",
+  "name": "Underwater_SootopolisCity",
   "primary_tileset": "gTileset_General",
   "secondary_tileset": "gTileset_Underwater",
   "width": 20,

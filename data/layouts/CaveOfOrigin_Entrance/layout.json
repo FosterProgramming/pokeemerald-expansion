@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_CAVE_OF_ORIGIN_ENTRANCE",
-  "name": "CaveOfOrigin_Entrance_Layout",
+  "name": "CaveOfOrigin_Entrance",
   "primary_tileset": "gTileset_General",
   "secondary_tileset": "gTileset_Cave",
   "width": 19,

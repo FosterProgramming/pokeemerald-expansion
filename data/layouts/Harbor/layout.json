@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_HARBOR",
-  "name": "Harbor_Layout",
+  "name": "Harbor",
   "primary_tileset": "gTileset_General",
   "secondary_tileset": "gTileset_Facility",
   "width": 24,

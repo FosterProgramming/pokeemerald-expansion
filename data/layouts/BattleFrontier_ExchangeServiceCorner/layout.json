@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_BATTLE_FRONTIER_EXCHANGE_SERVICE_CORNER",
-  "name": "BattleFrontier_ExchangeServiceCorner_Layout",
+  "name": "BattleFrontier_ExchangeServiceCorner",
   "primary_tileset": "gTileset_Building",
   "secondary_tileset": "gTileset_BattleFrontier",
   "width": 15,

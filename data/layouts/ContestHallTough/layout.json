@@ -1,6 +1,6 @@
 {
   "id": "LAYOUT_CONTEST_HALL_TOUGH",
-  "name": "ContestHallTough_Layout",
+  "name": "ContestHallTough",
   "primary_tileset": "gTileset_General",
   "secondary_tileset": "gTileset_Contest",
   "width": 15,
